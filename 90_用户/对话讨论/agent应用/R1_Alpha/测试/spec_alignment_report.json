@@ -1,0 +1,136 @@
+{
+  "report": "R1 Alpha · 断言覆盖 vs 《接口与配置默认清单》对齐清单",
+  "version": "r1.alpha.v0.3",
+  "generated_at": "2025-08-21T10:35:00Z",
+  "spec_doc": "R1_Alpha_接口与配置默认清单.md",
+  "files": {
+    "runner": "测试/r1_onetap_runner.py",
+    "artifacts_example_dirs": [
+      "测试/artifacts_all_pass_strict/",
+      "测试/artifacts_c06_hard/",
+      "测试/artifacts_ab_diff_negative2/",
+      "测试/artifacts_shortcuts_conflict2/",
+      "测试/artifacts_shortcuts_missing2/"
+    ]
+  },
+  "summary": {
+    "covered": [
+      "suite_summary.json 含 case-level tags 聚合",
+      "suite_summary.json 含 fail_reasons 聚合",
+      "JUnit 报告输出（testsuite/testcase/failure 文本包含 error_code 与 message）",
+      "C06 硬限制失败（TOKEN_BUDGET_HARD）",
+      "C07 无变更且 delta\u2260 0 触发 DELTA_MISMATCH",
+      "C08 SHORTCUT_CONFLICT 与 SHORTCUT_MISSING 负例"
+    ],
+    "partial": [
+      "预算状态：使用了 warn/hard 判定，但未校验 reserved_pct 字段的存在与显示语义",
+      "预算状态命名：runner 输出 released(=OK) vs 规范 OK/WARN/HARD",
+      "C08 仅校验产品动作快捷键（A/B diff、上下文注入/移除），未覆盖‘全局 Alt+/ Alt+D Alt+N Alt+K’基线"
+    ],
+    "missing": [
+      "Dry-Run 导出JSON完整Schema校验（conversation_id/estimated_writes/affected/examples/reserved_pct/selection.top_n/exceed_topn等）",
+      "Flush 行为（flush_enabled=false 时返回 FLUSH_DISABLED）",
+      "统一错误码命名映射（规范 TOKEN_OVER_HARD vs runner TOKEN_BUDGET_HARD）",
+      "日志结构字段校验（prompt_id/variant/token_usage/latency_ms/outcome/timestamp/event/meta）",
+      "i18n 键值存在性与插值变量校验",
+      "DAG 只读约束验证（只读视图、不允许编辑）",
+      "API 接口契约级联验证（MVP 9 个接口的字段与示例响应）"
+    ]
+  },
+  "detailed_alignment": [
+    {
+      "topic": "预算阈值与状态机",
+      "spec_reference": "warn_threshold=65000, hard_limit=70000；状态 OK/WARN/HARD，判定基于 billable_tokens；reserved_pct=0.08 仅用于UI提示",
+      "current": {
+        "validation": "C06 基于 billable_tokens 判定 warn/hard，并在 hard 触发失败",
+        "status_names": ["warn", "hard", "released"],
+        "junit_output": true
+      },
+      "coverage": "partial",
+      "gaps": [
+        "未强制要求 dry_run payload 含 reserved_pct/warn_threshold/hard_limit",
+        "状态名 released != 规范 OK（建议统一为 ok）",
+        "未体现‘EMA 平滑仅用于UI显示’（runner 范畴外，可忽略）"
+      ],
+      "actions": [
+        "在 C06 校验中补充对 budget.reserved_pct/warn_threshold/hard_limit 存在性的 schema 校验",
+        "将 metrics.budget_status 从 released 改为 ok（不影响外部API，仅内部一致性）"
+      ]
+    },
+    {
+      "topic": "Dry-Run 导出 JSON Schema",
+      "spec_reference": "version/conversation_id/estimated_writes/affected/examples(≤3)/budget(reserved_pct)/selection(top_n, selected_note_ids, exceed_topn)/timestamp",
+      "current": {
+        "validation": "仅读取 selection 与 budget.show_tokens/billable_tokens，未强制其余字段",
+        "negative_cases": ["硬限制"]
+      },
+      "coverage": "missing",
+      "actions": [
+        "在 C06 增加 schema 校验与字段完整性检查（含 examples ≤3, selection.top_n 等）",
+        "在 mock 生成默认 dry_run_c06.json 时补齐完整字段"
+      ]
+    },
+    {
+      "topic": "错误码与统一错误体",
+      "spec_reference": "{error_code,message,hint}；常见 TOKEN_OVER_WARN/TOKEN_OVER_HARD/FLUSH_DISABLED 等",
+      "current": {
+        "codes_in_use": ["TOKEN_BUDGET_HARD", "DELTA_MISMATCH", "SHORTCUT_CONFLICT", "SHORTCUT_MISSING"],
+        "junit": "failure.message 聚合 error_code；failure.text 含明细"
+      },
+      "coverage": "partial",
+      "gaps": [
+        "TOKEN_OVER_HARD vs TOKEN_BUDGET_HARD 命名不一致（可保留内部名，需提供对外映射或别名）",
+        "缺少 FLUSH_DISABLED 相关用例"
+      ],
+      "actions": [
+        "在 suite_summary.json 的 fail_reasons 输出层新增别名映射（如 TOKEN_OVER_HARD:+=TOKEN_BUDGET_HARD）",
+        "新增 C09_FLUSH_DISABLED 负例：模拟 flush 调用并期望失败"
+      ]
+    },
+    {
+      "topic": "Flush 行为（R1 默认禁用）",
+      "spec_reference": "所有提交返回 403 + FLUSH_DISABLED，并记录日志 flush_attempt(outcome=blocked)",
+      "current": {"validation": "未覆盖"},
+      "coverage": "missing",
+      "actions": [
+        "新增用例 C09_FLUSH_DISABLED，生成 flush_report.json 含 {error_code:'FLUSH_DISABLED'} 并聚合",
+        "在 mock 模式下自动生成 flush 样例"
+      ]
+    },
+    {
+      "topic": "可访问性与快捷键（基线）",
+      "spec_reference": "Alt+/ Alt+D Alt+N Alt+K，全局焦点顺序与 aria-live 提示",
+      "current": {
+        "required_actions": ["toggle_ab_view","export_ab_diff","copy_ab_diff","inject_context","remove_context"],
+        "keys": ["Ctrl+Shift+D","Ctrl+E","Ctrl+C","Ctrl+I","Ctrl+Backspace"]
+      },
+      "coverage": "partial",
+      "gaps": [
+        "未校验全局 Alt+/ Alt+D Alt+N Alt+K 基线"
+      ],
+      "actions": [
+        "扩展 required_actions：新增 global_search/open_dryrun_panel/add_golden_note/open_shortcuts_help 及 Alt 组合",
+        "沿用现有冲突/缺失校验以覆盖新增动作"
+      ]
+    },
+    {
+      "topic": "i18n 键与插值",
+      "spec_reference": "budget./dryrun./notes./dag./msg./flush. 以及 A/B compare 文案；插值变量校验",
+      "current": {"validation": "未覆盖"},
+      "coverage": "missing",
+      "actions": [
+        "新增可选用例 C10_I18N_KEYS：读取 i18n 映射文件，校验必需键存在与变量插值完整",
+        "缺失键落盘 missing_i18n_keys.json 便于修复"
+      ]
+    },
+    {
+      "topic": "日志结构",
+      "spec_reference": "prompt_id/user_id/variant/token_usage/latency_ms/outcome/timestamp/event/meta",
+      "current": {"validation": "未覆盖"},
+      "coverage": "missing",
+      "actions": [
+        "新增 C11_LOGGING_SCHEMA：对采样日志进行 schema 验证（可选，mock）"
+      ]
+    }
+  ]
+}

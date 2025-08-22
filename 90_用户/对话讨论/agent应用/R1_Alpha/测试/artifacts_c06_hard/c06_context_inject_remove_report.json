@@ -1,0 +1,35 @@
+{
+  "suite_id": "R1_ALPHA_2025_08_21",
+  "run_id": "run_20250821_102050",
+  "case_id": "C06_CONTEXT_INJECT_REMOVE",
+  "timestamp": "2025-08-21T10:20:50Z",
+  "version": "r1.alpha.v0.3",
+  "result": "fail",
+  "metrics": {
+    "selected_note_count": 0,
+    "billable_tokens": 70000,
+    "budget_status": "hard"
+  },
+  "limits": {
+    "warn_threshold": 65000,
+    "hard_limit": 70000
+  },
+  "artifacts": [
+    {
+      "type": "json",
+      "name": "dry_run_payload",
+      "path": "artifacts_c06_hard\\dry_run_c06.json"
+    }
+  ],
+  "errors": [
+    {
+      "error_code": "TOKEN_BUDGET_HARD",
+      "message": "billable_tokens 70000 >= hard_limit 70000"
+    }
+  ],
+  "tags": [
+    "context",
+    "budget",
+    "safety"
+  ]
+}

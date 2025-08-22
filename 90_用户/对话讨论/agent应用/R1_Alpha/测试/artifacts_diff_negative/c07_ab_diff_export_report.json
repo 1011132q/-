@@ -1,0 +1,40 @@
+{
+  "suite_id": "R1_ALPHA_2025_08_21",
+  "run_id": "run_20250821_093505",
+  "case_id": "C07_AB_DIFF_EXPORT",
+  "timestamp": "2025-08-21T09:35:05Z",
+  "version": "r1.alpha.v0.3",
+  "result": "fail",
+  "metrics": {
+    "nodes": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "delta": 1
+    },
+    "edges": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "delta": 0
+    },
+    "nochange": true
+  },
+  "limits": {
+    "warn_threshold": 65000,
+    "hard_limit": 70000
+  },
+  "artifacts": [
+    {
+      "type": "json",
+      "name": "ab_diff_summary",
+      "path": "d:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\90_用户\\对话讨论\\agent应用\\R1_Alpha\\测试\\artifacts_diff_negative\\ab_diff_c07.json"
+    }
+  ],
+  "errors": [
+    {
+      "error_code": "DELTA_MISMATCH",
+      "message": "nochange but delta != 0"
+    }
+  ]
+}

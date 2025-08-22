@@ -1,0 +1,27 @@
+{
+  "suite_id": "R1_ALPHA_2025_08_21",
+  "run_id": "run_20250821_085534",
+  "version": "r1.alpha.v0.3",
+  "timestamp": "2025-08-21T08:55:34Z",
+  "results": [
+    {
+      "case_id": "C06_CONTEXT_INJECT_REMOVE",
+      "result": "pass",
+      "report": "artifacts_diff_change\\c06_context_inject_remove_report.json"
+    },
+    {
+      "case_id": "C07_AB_DIFF_EXPORT",
+      "result": "pass",
+      "report": "artifacts_diff_change\\c07_ab_diff_export_report.json"
+    },
+    {
+      "case_id": "C08_ACCESSIBILITY_AND_SHORTCUTS",
+      "result": "pass",
+      "report": "artifacts_diff_change\\c08_accessibility_and_shortcuts_report.json"
+    }
+  ],
+  "summary": {
+    "pass": 3,
+    "fail": 0
+  }
+}

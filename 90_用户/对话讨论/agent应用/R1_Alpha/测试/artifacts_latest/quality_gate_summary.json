@@ -1,0 +1,19 @@
+{
+    "suite_id":  "R1_ALPHA_2025_08_21",
+    "run_id":  null,
+    "version":  "r1.alpha.v0.3",
+    "junit":  {
+                  "tests":  4,
+                  "failures":  0
+              },
+    "spec":  {
+                 "alignment_status":  "ok",
+                 "failed_checks":  0,
+                 "fail_reasons_aggregate":  null
+             },
+    "pass":  true,
+    "reasons":  [
+
+                ],
+    "timestamp":  "2025-08-22T10:51:45"
+}

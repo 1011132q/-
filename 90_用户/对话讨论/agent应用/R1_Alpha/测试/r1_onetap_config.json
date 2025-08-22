@@ -1,0 +1,15 @@
+{
+  "token_budget": {
+    "warn_threshold": 65000,
+    "hard_limit": 70000
+  },
+  "shortcuts": {
+    "required_actions": {
+      "toggle_ab_view": "Ctrl+Shift+D",
+      "export_ab_diff": "Ctrl+E",
+      "copy_ab_diff": "Ctrl+C",
+      "inject_context": "Ctrl+I",
+      "remove_context": "Ctrl+Backspace"
+    }
+  }
+}

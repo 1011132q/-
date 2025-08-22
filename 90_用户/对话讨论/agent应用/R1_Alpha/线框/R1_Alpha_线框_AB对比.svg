@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <title>R1 Alpha 线框：A/B 对比（最小可用）</title>
+  <rect x="0" y="0" width="1280" height="800" fill="#ffffff" stroke="#ddd"/>
+  <g id="Header">
+    <rect x="0" y="0" width="1280" height="60" fill="#f8f8f8" stroke="#ddd"/>
+    <text x="20" y="38" font-size="18" fill="#333">A/B 对比</text>
+  </g>
+  <g id="Controls">
+    <rect x="0" y="60" width="1280" height="70" fill="#fbfbfb" stroke="#eee"/>
+    <rect x="20" y="80" width="280" height="30" fill="#fff" stroke="#ccc"/>
+    <text x="25" y="100" font-size="12" fill="#666">选择左侧快照</text>
+    <rect x="320" y="80" width="280" height="30" fill="#fff" stroke="#ccc"/>
+    <text x="325" y="100" font-size="12" fill="#666">选择右侧快照</text>
+    <rect x="620" y="80" width="140" height="30" fill="#fff" stroke="#ccc"/>
+    <text x="630" y="100" font-size="12" fill="#666">只看差异</text>
+    <rect x="780" y="80" width="140" height="30" fill="#fff" stroke="#ccc"/>
+    <text x="820" y="100" font-size="12" fill="#666">导出</text>
+    <rect x="940" y="80" width="140" height="30" fill="#fff" stroke="#ccc"/>
+    <text x="980" y="100" font-size="12" fill="#666">复制示例</text>
+  </g>
+  <g id="Body">
+    <rect x="20" y="150" width="600" height="600" fill="#fff" stroke="#ccc"/>
+    <text x="30" y="175" font-size="14" fill="#333">A 版本（YYYY-MM-DD hh:mm）</text>
+    <rect x="660" y="150" width="600" height="600" fill="#fff" stroke="#ccc"/>
+    <text x="670" y="175" font-size="14" fill="#333">B 版本（YYYY-MM-DD hh:mm）</text>
+
+    <text x="20" y="140" font-size="12" fill="#666">差异摘要：节点 Δ+0，关系 Δ-0</text>
+  </g>
+
+  <g id="SpecNotes-ABCompare">
+    <desc><![CDATA[
+{
+  "notes": [
+    {"key": "ab.compare.title", "text": "A/B 对比"},
+    {"key": "ab.compare.select.prompt", "text": "请选择左侧与右侧的 Dry-Run 快照进行对比"},
+    {"key": "ab.compare.empty", "text": "暂无可对比的快照"},
+    {"key": "ab.compare.ready", "text": "对比就绪：{left_ts} vs {right_ts}"},
+    {"key": "ab.compare.diff.counts", "text": "节点 Δ{node_delta}，关系 Δ{edge_delta}"},
+    {"key": "ab.compare.left.label", "text": "A 版本（{left_ts}）"},
+    {"key": "ab.compare.right.label", "text": "B 版本（{right_ts}）"},
+    {"key": "ab.compare.view.toggle", "text": "只看差异"},
+    {"key": "ab.compare.export.success", "text": "差异摘要已导出"},
+    {"key": "ab.compare.copy.success", "text": "示例已复制"},
+    {"key": "ab.compare.nochange", "text": "无差异"}
+  ]
+}
+    ]]></desc>
+  </g>
+</svg>

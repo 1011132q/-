@@ -1,0 +1,24 @@
+{
+  "BatchID": "Batch-3",
+  "TargetThresholdTokens": 90000,
+  "ObservationPoints": [0.95, 0.98, 0.99],
+  "MergeStrategy": {
+    "Base": ["Batch-1", "Batch-2"],
+    "Additions": [
+      "D:/00-G.工作/0-AI工作区/0817_10人完美流程/90_用户/token测试/sync_manifest_lite.json"
+    ],
+    "Notes": "已启用方案B稳健优先，使用轻量摘要化的sync_manifest_lite.json降低WARNING概率，预估节省约23k tokens；本次Batch-3阈值提升至90k"
+  },
+  "AnchorsConfig": "anchor_suite_v2.json",
+  "Outputs": {
+    "Probe": "batch3_limit_probe_*.json",
+    "Anchors": "batch3_anchor_results_*.json",
+    "Log": "BATCH3_TEST_LOG_*.md",
+    "Summary": "BATCH3_TEST_SUMMARY_REPORT_*.md"
+  },
+  "Safety": {
+    "HeadroomMinPercent": 0.02,
+    "RollbackOn": ["探针状态=ERROR", "锚点通过率<0.95"],
+    "Warnings": ["探针状态=WARNING"]
+  }
+}

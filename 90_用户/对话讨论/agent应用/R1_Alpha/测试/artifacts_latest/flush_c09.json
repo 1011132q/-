@@ -1,0 +1,10 @@
+{
+  "version": "r1.alpha.v0.3",
+  "timestamp": "2025-08-21T13:58:39Z",
+  "flush_enabled": false,
+  "attempted": true,
+  "error": {
+    "error_code": "FLUSH_DISABLED",
+    "message": "Flush feature disabled by config"
+  }
+}

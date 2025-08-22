@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "covenant://data/campaign_context/v1",
+  "title": "数据契约：守护者聚合产物 - 战役上下文",
+  "description": "定义了由守护者(Guardian)为战役视界角色（如情节师）聚合的'战役上下文'数据结构。它提供了规划一个具体战役所需的最小完备信息集。",
+  "version": "1.0.0",
+  "type": "object",
+  "properties": {
+    "upstream_strategic_constraints": {
+      "description": "来自上游《宏观战略规划书》的核心约束与目标摘要",
+      "type": "object",
+      "properties": {
+        "plan_id": { "type": "string", "description": "来源规划的唯一ID" },
+        "narrative_stage": { "type": "string", "enum": ["S1", "S2", "S3", "S4"], "description": "当前战役所属的宏观叙事阶段" },
+        "km_value_budget": {
+          "type": "object",
+          "properties": {
+            "k_value_allocated": { "type": "number", "description": "分配给本战役的K值总预算" },
+            "m_value_target": { "type": "number", "description": "本战役需要达成的M值目标" }
+          },
+          "required": ["k_value_allocated", "m_value_target"]
+        },
+        "key_directives": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "必须在本战役中贯彻的最高指令列表"
+        }
+      },
+      "required": ["plan_id", "narrative_stage", "km_value_budget"]
+    },
+    "contextual_position": {
+      "description": "当前战役在全局故事线中的定位",
+      "type": "object",
+      "properties": {
+        "previous_campaign_outputs": { "type": "string", "description": "前序战役的关键输出或结局状态摘要" },
+        "next_campaign_inputs": { "type": "string", "description": "本战役需要为后续战役准备的关键输入或前提条件摘要" }
+      }
+    },
+    "key_entities_snapshot": {
+      "description": "本战役涉及的核心实体及其初始状态快照",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "entity_id": { "type": "string", "description": "实体唯一ID" },
+          "entity_type": { "type": "string", "enum": ["Character", "Item", "Location"], "description": "实体类型" },
+          "initial_state": {
+            "type": "object",
+            "description": "实体进入本战役时的关键状态属性",
+            "additionalProperties": true
+          }
+        },
+        "required": ["entity_id", "entity_type", "initial_state"]
+      }
+    }
+  },
+  "required": ["upstream_strategic_constraints", "contextual_position", "key_entities_snapshot"]
+}

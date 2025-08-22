@@ -1,0 +1,57 @@
+name: R1 Alpha CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test-and-gate:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies (if requirements.txt exists)
+        run: |
+          if (Test-Path '.\requirements.txt') { python -m pip install -r requirements.txt }
+
+      - name: Run suite (generate artifacts)
+        run: |
+          .\90_用户\对话讨论\agent应用\R1_Alpha\测试\run_suite.ps1 -Mode mock -Out artifacts_latest -StrictExit
+
+      - name: Quality gate (junit + spec alignment)
+        id: gate
+        continue-on-error: true
+        run: |
+          .\90_用户\对话讨论\agent应用\R1_Alpha\测试\quality_gate.ps1 -ArtifactsDir artifacts_latest -Strict -VerboseLog
+
+      - name: Upload artifacts_latest (always)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: artifacts_latest
+          path: 90_用户/对话讨论/agent应用/R1_Alpha/测试/artifacts_latest/**
+
+      - name: Upload artifacts_archive (best-effort)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: artifacts_archive
+          path: 90_用户/对话讨论/agent应用/R1_Alpha/测试/artifacts_archive/**
+          if-no-files-found: ignore
+
+      - name: Fail workflow if quality gate failed
+        if: steps.gate.outcome == 'failure'
+        run: |
+          Write-Error "Quality gate failed. See quality_gate_summary.json in artifacts_latest." 
+          exit 1

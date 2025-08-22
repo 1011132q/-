@@ -1,0 +1,16 @@
+﻿[
+    {
+        "BatchID":  "Batch-1",
+        "FileCount":  10,
+        "CumulativeChars":  139668,
+        "CumulativeTokensLow":  34920,
+        "Files":  "产品化文档_15_逻辑永续协议栈_V1.md; 21_角色规格书_守护者_V5.2.md; Token预算动态裁剪算法 V2.0.md; 思想之翼”知识库YAML化工程任务书.md; 苍穹系统API契约：战略视界 V1.4.md; 系统服务_苍穹调度器技术规格书  V1.3.md; 21_角色规格书_解构师_V4.1.md; 苍穹系统API契约：战术视界 V1.0.md; 苍穹系统API契约：战役视界 V1.4.md; 系统服务_苍穹控制塔UI_UX设计白皮书 V1.1.md"
+    },
+    {
+        "BatchID":  "Batch-2",
+        "FileCount":  23,
+        "CumulativeChars":  90623,
+        "CumulativeTokensLow":  22664,
+        "Files":  "系统服务_苍穹系统全局协议与服务宪章 V1.0.md; 苍穹系统基础宪章 V1.0.md; 产品化文档_00__知觉文学宇宙(SLU)架构.md; 系统服务_LLM网关技术规格书 V1.0.md; 系统服务_事件驱动架构技术规格书_V0.1.md; 《法则测试框架技术方案 V1.1（PoC落地版）》.md; generate_manifest.py; 完美原型_战术视界协作流程定义书_V1.0.md; 《苍穹契约注册与赋能中心技术规格书 V1.0》.md; 系统服务_苍穹系统任务型AI状态机模型定义 V2.0.md; 系统服务_苍穹认知加载服务技术规格书 V1.0.md; 《苍穹系统契约演进与兼容性策略 V0.1》.md; 系统服务：AI上诉法院运作白皮书 V1.0.md; 产品化文档_20_长篇叙事确定性工程提案.md; 用户最新计划_00_下一步计划.md; 苍穹系统宪章_战略视界_V1.0.md; 产品化文档_10__苍穹系统 V2.5.md; 苍穹系统宪章_战术视界_V1.0.md; 《定义》五层记忆上下文模型.md; 苍穹系统宪章_战役视界_V1.0.md; data_covenant_campaign_context_v1.json; data_covenant_strategic_outline_v1.json; data_covenant_tactical_context_v1.json"
+    }
+]

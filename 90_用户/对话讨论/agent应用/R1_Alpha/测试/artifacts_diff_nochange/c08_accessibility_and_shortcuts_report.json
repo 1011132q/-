@@ -1,0 +1,19 @@
+{
+  "suite_id": "R1_ALPHA_2025_08_21",
+  "run_id": "run_20250821_085552",
+  "case_id": "C08_ACCESSIBILITY_AND_SHORTCUTS",
+  "timestamp": "2025-08-21T08:55:52Z",
+  "version": "r1.alpha.v0.3",
+  "result": "pass",
+  "metrics": {
+    "shortcut_count": 5,
+    "conflicts": 0,
+    "missing_actions": 0
+  },
+  "limits": {
+    "warn_threshold": 65000,
+    "hard_limit": 70000
+  },
+  "artifacts": [],
+  "errors": []
+}

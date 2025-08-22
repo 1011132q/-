@@ -1,0 +1,40 @@
+{
+  "suite_id": "R1_ALPHA_2025_08_21",
+  "run_id": "run_20250821_102034",
+  "case_id": "C07_AB_DIFF_EXPORT",
+  "timestamp": "2025-08-21T10:20:34Z",
+  "version": "r1.alpha.v0.3",
+  "result": "pass",
+  "metrics": {
+    "nodes": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "delta": 0
+    },
+    "edges": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "delta": 0
+    },
+    "nochange": true
+  },
+  "limits": {
+    "warn_threshold": 65000,
+    "hard_limit": 70000
+  },
+  "artifacts": [
+    {
+      "type": "json",
+      "name": "ab_diff_summary",
+      "path": "artifacts_all_pass_strict\\ab_diff_c07.json"
+    }
+  ],
+  "errors": [],
+  "tags": [
+    "ab_diff",
+    "export",
+    "graph_diff"
+  ]
+}

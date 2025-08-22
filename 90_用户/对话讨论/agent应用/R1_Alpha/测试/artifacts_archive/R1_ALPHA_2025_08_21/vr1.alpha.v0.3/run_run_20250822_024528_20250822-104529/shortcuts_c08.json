@@ -1,0 +1,13 @@
+{
+  "shortcuts": {
+    "toggle_ab_view": "Ctrl+Shift+D",
+    "export_ab_diff": "Ctrl+E",
+    "copy_ab_diff": "Ctrl+C",
+    "inject_context": "Ctrl+I",
+    "remove_context": "Ctrl+Backspace",
+    "global_quick_actions": "Alt+/",
+    "global_focus_diff": "Alt+D",
+    "global_new_note": "Alt+N",
+    "global_focus_knowledge": "Alt+K"
+  }
+}

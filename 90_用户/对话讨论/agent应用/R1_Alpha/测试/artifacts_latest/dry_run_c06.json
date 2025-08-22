@@ -1,0 +1,22 @@
+{
+  "version": "r1.alpha.v0.3",
+  "timestamp": "2025-08-22T02:45:28Z",
+  "conversation_id": "mock_conversation",
+  "estimated_writes": 0,
+  "affected": {
+    "notes": 0
+  },
+  "examples": [],
+  "selection": {
+    "selected_note_ids": [],
+    "top_n": 5,
+    "exceed_topn": false
+  },
+  "budget": {
+    "show_tokens": 0,
+    "billable_tokens": 0,
+    "warn_threshold": 65000,
+    "hard_limit": 70000,
+    "reserved_pct": 0.08
+  }
+}

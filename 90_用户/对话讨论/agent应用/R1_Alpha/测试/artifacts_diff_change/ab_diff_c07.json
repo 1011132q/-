@@ -1,0 +1,8 @@
+{
+  "left_ts": "2025-08-21T00:00:00Z",
+  "right_ts": "2025-08-21T00:05:00Z",
+  "diff": {
+    "nodes": {"added": ["n1"], "removed": [], "changed": [], "delta": 1},
+    "edges": {"added": ["e1"], "removed": [], "changed": [], "delta": 1}
+  }
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>R1 Alpha Wireframe - Golden Notes</title>
+  <rect x="0" y="0" width="1200" height="800" fill="#0f1115"/>
+  <!-- Header -->
+  <rect x="0" y="0" width="1200" height="56" fill="#151922"/>
+  <text x="20" y="35" fill="#e6e9ef" font-family="Inter, Arial" font-size="18" font-weight="700">WebAI · 黄金笔记（Golden Notes）· R1 Alpha</text>
+  <!-- Left Governance Panel -->
+  <rect x="0" y="56" width="260" height="744" fill="#12161d" stroke="#2a3242"/>
+  <text x="20" y="86" fill="#9fb0c6" font-size="14">治理面板</text>
+  <rect x="16" y="100" width="228" height="36" rx="8" fill="#1b2130" stroke="#2f3b52"/>
+  <text x="26" y="124" fill="#e6e9ef" font-size="13">黄金笔记 Top-N=5（reserved 8%）</text>
+  <!-- Golden Notes List -->
+  <g id="notes">
+    <rect x="290" y="80" width="620" height="520" rx="12" fill="#12161d" stroke="#2a3242"/>
+    <text x="310" y="110" fill="#9fb0c6" font-size="14">黄金笔记</text>
+    <!-- Toolbar -->
+    <rect x="300" y="126" width="600" height="40" rx="8" fill="#1b2130"/>
+    <text x="314" y="151" fill="#e6e9ef" font-size="12">+ 新增笔记</text>
+    <text x="404" y="151" fill="#e6e9ef" font-size="12">注入上下文</text>
+    <text x="514" y="151" fill="#e6e9ef" font-size="12">移除</text>
+    <text x="584" y="151" fill="#e6e9ef" font-size="12">上移</text>
+    <text x="634" y="151" fill="#e6e9ef" font-size="12">下移</text>
+    <!-- Note Items -->
+    <rect x="300" y="176" width="600" height="52" rx="8" fill="#161b24" stroke="#2f3b52"/>
+    <text x="314" y="206" fill="#e6e9ef" font-size="13">[1] 任务A · 目标/约束/证据（星标）</text>
+    <rect x="300" y="236" width="600" height="52" rx="8" fill="#161b24" stroke="#2f3b52"/>
+    <text x="314" y="266" fill="#e6e9ef" font-size="13">[2] 任务B · 目标/约束/证据</text>
+    <rect x="300" y="296" width="600" height="52" rx="8" fill="#161b24" stroke="#2f3b52"/>
+    <text x="314" y="326" fill="#e6e9ef" font-size="13">[3] 任务C · 目标/约束/证据</text>
+    <rect x="300" y="356" width="600" height="52" rx="8" fill="#161b24" stroke="#2f3b52"/>
+    <text x="314" y="386" fill="#e6e9ef" font-size="13">[4] 任务D · 目标/约束/证据</text>
+    <rect x="300" y="416" width="600" height="52" rx="8" fill="#161b24" stroke="#2f3b52"/>
+    <text x="314" y="446" fill="#e6e9ef" font-size="13">[5] 任务E · 目标/约束/证据</text>
+    <!-- Budget Bar -->
+    <rect x="300" y="520" width="600" height="12" rx="6" fill="#20283a"/>
+    <rect x="300" y="520" width="48" height="12" rx="6" fill="#6e59f6"/>
+    <text x="910" y="532" fill="#9fb0c6" font-size="12">Reserved 8% | Top-5 注入</text>
+  </g>
+  <!-- Right Context Preview -->
+  <rect x="930" y="80" width="250" height="520" rx="12" fill="#12161d" stroke="#2a3242"/>
+  <text x="950" y="110" fill="#9fb0c6" font-size="14">上下文注入预览</text>
+  <text x="946" y="140" fill="#e6e9ef" font-size="12">- 任务A · 目标/约束/证据</text>
+  <text x="946" y="160" fill="#e6e9ef" font-size="12">- 任务B · 目标/约束/证据</text>
+  <!-- Footer guidance -->
+  <text x="20" y="780" fill="#9fb0c6" font-size="12">提示：先 dry-run 再提交；超过70k tokens 显示预警，禁止直接提交；JSON输出需闭合。</text>
+  <g id="SpecNotes-GoldenNotes" visibility="hidden" data-type="spec-notes">
+    <desc><![CDATA[
+{
+  "component": "GoldenNotes",
+  "empty": {"key":"notes.empty","text":"暂无黄金笔记。添加后可注入上下文并参与推理。"},
+  "exceed_topn": {"key":"notes.exceed_topn","text":"已选择超过Top-N（{selected}/{top_n}），可继续Dry-Run，但可能触发预算预警。"},
+  "add_success": {"key":"notes.add_success","text":"已添加 1 条黄金笔记。"},
+  "delete_confirm": {"key":"notes.delete_confirm","text":"确认删除该笔记？此操作不可撤销。"},
+  "inject_success": {"key":"notes.inject_success","text":"已注入 {count} 条黄金笔记。"},
+  "budget_warn": {"key":"budget.warn","text":"已达 {percent}% 上下文预算（{billable_tokens}/{warn_threshold}）。"},
+  "budget_hard": {"key":"budget.hard","text":"达到 {hard_limit} tokens 硬限制，已禁止提交。"}
+}
+    ]]></desc>
+  </g>
+</svg>

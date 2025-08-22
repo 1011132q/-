@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="R1_ALPHA_2025_08_21" tests="4" failures="0"><testcase classname="R1_ALPHA_2025_08_21" name="C06_CONTEXT_INJECT_REMOVE" /><testcase classname="R1_ALPHA_2025_08_21" name="C07_AB_DIFF_EXPORT" /><testcase classname="R1_ALPHA_2025_08_21" name="C08_ACCESSIBILITY_AND_SHORTCUTS" /><testcase classname="R1_ALPHA_2025_08_21" name="C09_FLUSH_DISABLED" /></testsuite>

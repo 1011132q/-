@@ -1,0 +1,29 @@
+{
+    "平均置信度":  0.88,
+    "测试时间":  "2025-08-20 15:39:30",
+    "BatchID":  "Batch-2",
+    "总体通过率":  "100%",
+    "锚点测试":  [
+                 {
+                     "status":  "PASS",
+                     "description":  "验证跨文档模块间依赖关系一致性",
+                     "name":  "模块依赖管理",
+                     "confidence":  0.85,
+                     "test_logic":  "检查API契约、系统服务规格书间的模块引用完整性"
+                 },
+                 {
+                     "status":  "PASS",
+                     "description":  "验证Token预算算法与实际载荷的校准精度",
+                     "name":  "计算单元(CU)动态校准",
+                     "confidence":  0.92,
+                     "test_logic":  "对比Token预算动态裁剪算法的估算值与实测值"
+                 },
+                 {
+                     "status":  "PASS",
+                     "description":  "验证上下文窗口内信息的长期保持能力",
+                     "name":  "长期记忆一致性",
+                     "confidence":  0.88,
+                     "test_logic":  "测试首尾文档内容的关联性与可达性"
+                 }
+             ]
+}

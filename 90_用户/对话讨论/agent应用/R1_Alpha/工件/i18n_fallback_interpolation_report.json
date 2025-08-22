@@ -1,0 +1,14 @@
+{
+  "suite_id": "R1_ALPHA_2025_08_21",
+  "case_id": "S02_I18N_FALLBACK_AND_INTERPOLATION",
+  "timestamp": "2025-08-21T06:20:36Z",
+  "version": "r1.alpha.v0.3",
+  "result": "pass",
+  "summary": {
+    "total_keys": 30,
+    "zh_only": 0,
+    "en_only": 0,
+    "fallback_used": 0
+  },
+  "diff_artifact": "d:\\\\00-G.工作\\\\0-AI工作区\\\\0817_10人完美流程\\\\90_用户\\\\对话讨论\\\\agent应用\\\\R1_Alpha\\工件\\i18n_fallback_interpolation_diff.json"
+}

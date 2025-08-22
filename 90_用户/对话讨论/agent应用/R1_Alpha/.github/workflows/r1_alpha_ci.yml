@@ -1,0 +1,100 @@
+name: R1 Alpha CI
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '测试/**'
+      - '.github/workflows/r1_alpha_ci.yml'
+      - 'R1_Alpha_生产进度追踪.md'
+  pull_request:
+    paths:
+      - '测试/**'
+      - '.github/workflows/r1_alpha_ci.yml'
+      - 'R1_Alpha_生产进度追踪.md'
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: ${{ github.workspace }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: |
+            requirements.txt
+            测试/requirements.txt
+
+      - name: Show Python version
+        run: |
+          python --version
+          pip --version
+
+      - name: Install dependencies (if present)
+        run: |
+          if (Test-Path -LiteralPath "requirements.txt") { pip install -r "requirements.txt" }
+          if (Test-Path -LiteralPath "测试/requirements.txt") { pip install -r "测试/requirements.txt" }
+
+      - name: Run test suite
+        run: |
+          & "测试/run_suite.ps1" -Mode mock -Out artifacts_latest -StrictExit
+
+      - name: Run quality gate
+        id: gate
+        continue-on-error: true
+        run: |
+          & "测试/quality_gate.ps1" -ArtifactsDir "测试/artifacts_latest" -Strict -VerboseLog
+          $gateSummaryPath = "测试/artifacts_latest/quality_gate_summary.json"
+          if (Test-Path -LiteralPath $gateSummaryPath) {
+            Write-Host "Gate summary path: $gateSummaryPath"
+            $content = Get-Content -Raw -LiteralPath $gateSummaryPath
+            Write-Host "Gate Summary JSON:"; Write-Host $content
+            try {
+              $obj = $content | ConvertFrom-Json
+              if ($null -ne $obj.pass) {
+                "gate_pass=$($obj.pass)" | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding utf8 -Append
+              }
+            } catch {
+              Write-Warning "Failed to parse gate summary JSON for outputs."
+            }
+          } else {
+            Write-Warning "quality_gate_summary.json not found; downstream step will treat as failure."
+          }
+
+      - name: Upload artifacts_latest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: artifacts_latest
+          path: |
+            测试/artifacts_latest/
+
+      - name: Upload artifacts_archive
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: artifacts_archive
+          path: |
+            测试/artifacts_archive/
+
+      - name: Fail workflow if quality gate failed
+        if: always()
+        run: |
+          $gatePass = "${{ steps.gate.outputs.gate_pass }}"
+          if ([string]::IsNullOrWhiteSpace($gatePass)) {
+            Write-Error "Quality gate outcome not available (missing quality_gate_summary.json). Failing build."
+          } elseif ($gatePass -ieq 'true') {
+            Write-Host "Quality gate PASS."
+          } else {
+            Write-Error "Quality gate FAIL (gate_pass=$gatePass)."
+          }

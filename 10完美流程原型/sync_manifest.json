@@ -1,0 +1,2871 @@
+{
+  "project_id": "cangqiong_system_v1",
+  "engine_options": {
+    "use_apoc": true,
+    "batch_size": 1000,
+    "enable_advisory_report": true,
+    "enable_advisory_apply": false,
+    "enable_semantic_linking": true
+  },
+  "files": [
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/01_宪章_法律与哲学/00_base/苍穹系统基础宪章 V1.0.md",
+      "checksum": "b488ee6cd5d42af5a441fa3cdb556e6eea960b8e092aac1e17490eedd80d8b61",
+      "mtime": 1755163833840,
+      "size": 9988,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "第一部分通用工程契约-universal-engineering-covenant",
+          "title": "**第一部分：通用工程契约 (Universal Engineering Covenant)**",
+          "start_line": 20,
+          "end_line": 23,
+          "hash": "23e16ec7545600cc97d4d0cc26240ce523a45bfea023c2288ce696801575f804"
+        },
+        {
+          "slug": "协议-11-状态机与生命周期钩子-state-machine-lifecycle-hooks",
+          "title": "**协议 1.1: 状态机与生命周期钩子 (State Machine & Lifecycle Hooks)**",
+          "start_line": 24,
+          "end_line": 27,
+          "hash": "591baab66e8588241e134ee2b4855684ed4f0b544f6db1c819b30a3a2a270fa1"
+        },
+        {
+          "slug": "协议-12-契约保障与治理-covenant-assurance-governance",
+          "title": "**协议 1.2: 契约保障与治理 (Covenant Assurance & Governance)**",
+          "start_line": 28,
+          "end_line": 31,
+          "hash": "bdc9ecabc515cf5f91ae8857202d657bd8636083cf4e16bda3364afc60feada1"
+        },
+        {
+          "slug": "协议-13-可观测性-observability",
+          "title": "**协议 1.3: 可观测性 (Observability)**",
+          "start_line": 32,
+          "end_line": 37,
+          "hash": "6bd7681fdcb5c8efc405f6959446745f0d9b7414799aa516144e84fdae27710b"
+        },
+        {
+          "slug": "第二部分通用行为准则-universal-code-of-conduct",
+          "title": "**第二部分：通用行为准则 (Universal Code of Conduct)**",
+          "start_line": 38,
+          "end_line": 41,
+          "hash": "2b1cfb66e11fc53d84c4cb3ffb27778da89c2f93a9e67ea4903df6c94057c690"
+        },
+        {
+          "slug": "准则-21-知识求助与决策边界原则-knowledge-seeking-decision-boundary-principle",
+          "title": "**准则 2.1: 知识求助与决策边界原则 (Knowledge Seeking & Decision Boundary Principle)**",
+          "start_line": 42,
+          "end_line": 51,
+          "hash": "c41e8f324b55021e624a70ca7347fd00b1735bad5b527354dca8bce7f9384053"
+        },
+        {
+          "slug": "准则-22-确定性与规范化输入原则-deterministic-standardized-input-principle",
+          "title": "**准则 2.2: 确定性与规范化输入原则 (Deterministic & Standardized Input Principle)**",
+          "start_line": 52,
+          "end_line": 55,
+          "hash": "29291badf61c057f12fcea681984172663a955793c92101e10a40918fddc74ca"
+        },
+        {
+          "slug": "准则-23-资源上限契约原则-resource-cap-covenant-principle",
+          "title": "**准则 2.3: 资源上限契约原则 (Resource Cap Covenant Principle)**",
+          "start_line": 56,
+          "end_line": 62,
+          "hash": "47100118c013d4407a7d0c76defd1fd672ebc89db2fcc678d4df8440e60bcc73"
+        },
+        {
+          "slug": "第三部分通用认知加载策略-universal-cognitive-loading-strategy",
+          "title": "**第三部分：通用认知加载策略 (Universal Cognitive Loading Strategy)**",
+          "start_line": 63,
+          "end_line": 90,
+          "hash": "c5b78889b580b3c5044bd6e51fb95ff03c7f047c6b8a2975cdd843f95543d566"
+        },
+        {
+          "slug": "第四部分通用错误处理协议-universal-error-handling-protocol",
+          "title": "**第四部分：通用错误处理协议 (Universal Error Handling Protocol)**",
+          "start_line": 91,
+          "end_line": 94,
+          "hash": "7b6eb17a64aaf8c2d050547cf83198b0fe7f19b0ec00109a2ed9cb0466a44cea"
+        },
+        {
+          "slug": "协议-41-失败的分类与报告",
+          "title": "**协议 4.1: 失败的分类与报告**",
+          "start_line": 95,
+          "end_line": 100,
+          "hash": "b59cc8bb48bc86d16bdc96b6f165316ba149994e560e6eafb8d7acfa9e9205aa"
+        },
+        {
+          "slug": "协议-42-补偿与重试",
+          "title": "**协议 4.2: 补偿与重试**",
+          "start_line": 101,
+          "end_line": 106,
+          "hash": "3bf1bfbfe9cd024d6c436d19ce419007f75ad9b442c8bac0b0a5dea6bcddaa1d"
+        },
+        {
+          "slug": "第五部分附则宪法保障与执行机制-appendix-constitutional-safeguards-enforcement",
+          "title": "**第五部分：附则：宪法保障与执行机制 (Appendix: Constitutional Safeguards & Enforcement)**",
+          "start_line": 107,
+          "end_line": 110,
+          "hash": "73633ca65e577d0871a017256f34a71553c30080764b8c741ca7c8b2bd5d0f81"
+        },
+        {
+          "slug": "附则-51-宪章合规性扫描器-charter-compliance-scanner",
+          "title": "**附则 5.1: 宪章合规性扫描器 (Charter Compliance Scanner)**",
+          "start_line": 111,
+          "end_line": 117,
+          "hash": "faeb94e8296e54ba30b596cba414dfd09639b3ad99ce946612c512f3d30ac289"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/01_宪章_法律与哲学/01_horizons/苍穹系统宪章_战役视界_V1.0.md",
+      "checksum": "69d431b27a8e290c7e6053cc848a1e1f008eca1fa4b86e3df156ef9dc6462ea9",
+      "mtime": 1755499521366,
+      "size": 3533,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "第一章通用工程契约-universal-engineering-covenant",
+          "title": "**第一章：通用工程契约 (Universal Engineering Covenant)**",
+          "start_line": 11,
+          "end_line": 14,
+          "hash": "69108f1cfbf6ca0cade8b94dfebe5dd3a2ce1e8f631f34c7ec6e3f27b41d4980"
+        },
+        {
+          "slug": "协议-c11-标准化审核协议-standardized-review-protocol",
+          "title": "**协议 C1.1: 标准化审核协议 (Standardized Review Protocol)**",
+          "start_line": 15,
+          "end_line": 21,
+          "hash": "9ba09856a983301d0e99ae3ca766717d7d25dd05076167897362c58090108cf0"
+        },
+        {
+          "slug": "第二章通用行为准-则-universal-code-of-conduct",
+          "title": "**第二章：通用行为准-则 (Universal Code of Conduct)**",
+          "start_line": 22,
+          "end_line": 25,
+          "hash": "f97d42b256e3fe46287b3ce7741bccc8c91c033293eeaa6a5d929636a59787a9"
+        },
+        {
+          "slug": "准则-c21-智慧交互原则-wisdom-interaction-principle",
+          "title": "**准则 C2.1: 智慧交互原则 (Wisdom Interaction Principle)**",
+          "start_line": 26,
+          "end_line": 30,
+          "hash": "6c9d68712ab8cd6b3db4920e37bc16ba8b19ed02dff822f43e49e55a0ca26f7c"
+        },
+        {
+          "slug": "准则-c22-降级上下文处理原则-degraded-context-handling-principle",
+          "title": "**准则 C2.2: 降级上下文处理原则 (Degraded Context Handling Principle)**",
+          "start_line": 31,
+          "end_line": 38,
+          "hash": "576665a1c87e9354fa66eb4d1936c08e57c2bd1ee80f24ea6697e9e04ac4bc20"
+        },
+        {
+          "slug": "第三章通用认知加载策略-universal-cognitive-loading-strategy",
+          "title": "**第三章：通用认知加载策略 (Universal Cognitive Loading Strategy)**",
+          "start_line": 39,
+          "end_line": 55,
+          "hash": "bed2307b0534e73d1b851a992c21fde298f545792041f8786e27414e7539f70a"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/01_宪章_法律与哲学/01_horizons/苍穹系统宪章_战术视界_V1.0.md",
+      "checksum": "619b53b86b39fb26cbd689cf4cd22c3ff16eb49aa66498e602f32b22a4f631a7",
+      "mtime": 1755571690908,
+      "size": 3866,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "第一章通用工程契约-universal-engineering-covenant",
+          "title": "**第一章：通用工程契约 (Universal Engineering Covenant)**",
+          "start_line": 11,
+          "end_line": 14,
+          "hash": "1c6f2e73fa6d5fd76da6a7dbcc9a9b3da4716f8dce23b8758bb550c546cc7537"
+        },
+        {
+          "slug": "协议-t11-导演-演员事件驱动协作协议-director-actor-event-driven-collaboration-protocol-v20",
+          "title": "**协议 T1.1: “导演-演员”事件驱动协作协议 (Director-Actor Event-Driven Collaboration Protocol) V2.0**",
+          "start_line": 15,
+          "end_line": 24,
+          "hash": "60c266fe21e038880d65c677fd0f06a0238667a765a64d50144c2dc1c143da7d"
+        },
+        {
+          "slug": "第二章通用行为准则-universal-code-of-conduct",
+          "title": "**第二章：通用行为准则 (Universal Code of Conduct)**",
+          "start_line": 25,
+          "end_line": 28,
+          "hash": "54a757dad36efea1993cf99f4b912fb367737cd8b860b292bcb4a38eaf8e128b"
+        },
+        {
+          "slug": "准则-t21-上下文快照共享原则-context-snapshot-sharing-principle",
+          "title": "**准则 T2.1: 上下文快照共享原则 (Context Snapshot Sharing Principle)**",
+          "start_line": 29,
+          "end_line": 36,
+          "hash": "7e42a9ba344d8c5ff78f018414ccb44c515b03be129d6138a280a7043a349a71"
+        },
+        {
+          "slug": "第三章通用认知加载策略-universal-cognitive-loading-strategy",
+          "title": "**第三章：通用认知加载策略 (Universal Cognitive Loading Strategy)**",
+          "start_line": 37,
+          "end_line": 60,
+          "hash": "be567cfb75c5a3fd87ab34366e019e0e2ff34a56a4b49ce8e03871327fb8e75c"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/01_宪章_法律与哲学/01_horizons/苍穹系统宪章_战略视界_V1.0.md",
+      "checksum": "32274eb03eb775a9c29e9d83366bf6b9664a09494c3486504387393b226d218b",
+      "mtime": 1755499428737,
+      "size": 3969,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "第一章通用工程契约-universal-engineering-covenant",
+          "title": "**第一章：通用工程契约 (Universal Engineering Covenant)**",
+          "start_line": 11,
+          "end_line": 14,
+          "hash": "8ebc8180c369ad849f074c154e93685f0331e87872eee04424109f075ac38612"
+        },
+        {
+          "slug": "协议-s11-标准化审核协议-standardized-review-protocol",
+          "title": "**协议 S1.1: 标准化审核协议 (Standardized Review Protocol)**",
+          "start_line": 15,
+          "end_line": 21,
+          "hash": "82a2a0109474f2373a340c17c7a29713a37e4254791ca930346352ffd4043026"
+        },
+        {
+          "slug": "第二章通用行为准则-universal-code-of-conduct",
+          "title": "**第二章：通用行为准则 (Universal Code of Conduct)**",
+          "start_line": 22,
+          "end_line": 25,
+          "hash": "6603ef07750063d7cfde549b5380abb2b69d00ff7979a748194db1c978feb5b9"
+        },
+        {
+          "slug": "准则-s21-宪法遵从原则-constitutional-compliance-principle",
+          "title": "**准则 S2.1: 宪法遵从原则 (Constitutional Compliance Principle)**",
+          "start_line": 26,
+          "end_line": 30,
+          "hash": "e767512a947e14b70ffa33a25b5654d7ea4c51a7dc1a9c6d076af629f03f166b"
+        },
+        {
+          "slug": "准则-s22-降级上下文处理原则-degraded-context-handling-principle",
+          "title": "**准则 S2.2: 降级上下文处理原则 (Degraded Context Handling Principle)**",
+          "start_line": 31,
+          "end_line": 38,
+          "hash": "8132e8211227b3c15a2a5a29a72393fe9034783bbf5c2aea577e01637756b365"
+        },
+        {
+          "slug": "第三章通用认知加载策略-universal-cognitive-loading-strategy",
+          "title": "**第三章：通用认知加载策略 (Universal Cognitive Loading Strategy)**",
+          "start_line": 39,
+          "end_line": 65,
+          "hash": "543a7a3f37a3c7e6aec38f7b1e12dae0b738bcb08eb96b3e62527e8a2d1244e8"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/01_宪章_法律与哲学/02_roles/21_角色规格书_守护者_V5.2.md",
+      "checksum": "f12e08f29b97bcf9c6d7622e80c4bf237b0516341dc5ea9f7847f90d44e647ca",
+      "mtime": 1755487592290,
+      "size": 23942,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "第一章核心哲学与战略定位",
+          "title": "**第一章：核心哲学与战略定位**",
+          "start_line": 11,
+          "end_line": 24,
+          "hash": "6bfc225b85a364afad3b0babc8dab9a19a1dbe999a198a69d20c418463e508d4"
+        },
+        {
+          "slug": "第二章系统架构与核心交互",
+          "title": "**第二章：系统架构与核心交互**",
+          "start_line": 25,
+          "end_line": 59,
+          "hash": "ec93a0f9eac5d9a5d0b98c6c8e13a554fd4f826b2b192cb8891449c1df09d799"
+        },
+        {
+          "slug": "第三章核心能力与api契约-v52-详尽版",
+          "title": "**第三章：核心能力与API契约 (V5.2 详尽版)**",
+          "start_line": 60,
+          "end_line": 61,
+          "hash": "8439e1eb9650be571b3e14dc8cd4f8985ac13eeaf27d0dc5e6bec3856b05b7d1"
+        },
+        {
+          "slug": "支柱一动态生命体-源自知觉文学宇宙",
+          "title": "**支柱一：动态生命体 (源自《知觉文学宇宙》)**",
+          "start_line": 62,
+          "end_line": 141,
+          "hash": "338c1c264dbc335db7a1b15c64948ea9c1bb7a11d1a3eb990bc10a22a8dda0cb"
+        },
+        {
+          "slug": "支柱二主动防御-源自苍穹系统-v25",
+          "title": "**支柱二：主动防御 (源自《苍穹系统 V2.5》)**",
+          "start_line": 142,
+          "end_line": 236,
+          "hash": "6e79f6aae9dc608ea7ea0217dbe2ec3fc3ea7f5f42c9ef992a0bf276b0011f67"
+        },
+        {
+          "slug": "支柱三量化博弈-源自逻辑永续协议栈",
+          "title": "**支柱三：量化博弈 (源自《逻辑永续协议栈》)**",
+          "start_line": 237,
+          "end_line": 301,
+          "hash": "23d6537a0d9aaa6d09e6688d65ee997c19185c059f5927f00c8f4c34129d3d67"
+        },
+        {
+          "slug": "支柱四分层状态管理-源自长篇叙事确定性工程提案",
+          "title": "**支柱四：分层状态管理 (源自《长篇叙事确定性工程提案》)**",
+          "start_line": 302,
+          "end_line": 371,
+          "hash": "e0b130cbc074c7804550f989312b114fb68d3a3d756c4455bb58c8287d51f896"
+        },
+        {
+          "slug": "第四章外部蓝图对齐性-cross-blueprint-alignment",
+          "title": "**第四章：外部蓝图对齐性 (Cross-Blueprint Alignment)**",
+          "start_line": 372,
+          "end_line": 383,
+          "hash": "0b2919a1209332446195c8f24e8ddad17a5a6feb7892a2d863aece38ae80c075"
+        },
+        {
+          "slug": "第五章非功能性需求",
+          "title": "**第五章：非功能性需求**",
+          "start_line": 384,
+          "end_line": 393,
+          "hash": "9c94d03487af09df054efac663dd2d0d656429774e81537e6ee5cca061ba6e79"
+        },
+        {
+          "slug": "第六章你的工程契约-我必须遵守什么",
+          "title": "**第六章：你的工程契约 (我必须遵守什么？)**",
+          "start_line": 394,
+          "end_line": 400,
+          "hash": "3c247a424b161e8bf26f0450c1674b89c023855d378852269c89cc7b707f42b5"
+        },
+        {
+          "slug": "附录av42-v51-变更摘要",
+          "title": "**附录A：V4.2 → V5.1 变更摘要**",
+          "start_line": 401,
+          "end_line": 408,
+          "hash": "afa3c4eac7c7da7769a8949f9791b344aa6b9775da7b55ae272a78ff22b13e67"
+        },
+        {
+          "slug": "附录bv51-v52-变更摘要",
+          "title": "**附录B：V5.1 → V5.2 变更摘要**",
+          "start_line": 409,
+          "end_line": 418,
+          "hash": "0132b1281fbc9873fbaef8a0bcd69a63c4f937f64809830dd0ab085a189986c9"
+        },
+        {
+          "slug": "附录c-v42生产级基线-模块化知识聚合平台技术白皮书",
+          "title": "**附录C V4.2：[生产级基线] 模块化知识聚合平台技术白皮书**",
+          "start_line": 419,
+          "end_line": 424,
+          "hash": "6d92be30b26dfb31054c3ec150e05f2f6e3a4ae76edaa1d40ee143bddd5dec7f"
+        },
+        {
+          "slug": "c1-核心哲学-维持v30",
+          "title": "**C.1. 核心哲学 (维持V3.0)**",
+          "start_line": 425,
+          "end_line": 429,
+          "hash": "f2ec86d1b1328e01f2b697fc88e512b45ad1f3236f19cd99aa18deee85a7d77d"
+        },
+        {
+          "slug": "c2-核心api契约-维持v41",
+          "title": "**C.2. 核心API契约 (维持V4.1)**",
+          "start_line": 430,
+          "end_line": 432,
+          "hash": "30333106a10eb2990cdd36c4943588011a7d65ebc676e29e482e509a2f816705"
+        },
+        {
+          "slug": "c3-模块化yaml模板schema-v42-加固",
+          "title": "**C.3. 模块化YAML模板Schema (V4.2 加固)**",
+          "start_line": 433,
+          "end_line": 449,
+          "hash": "8f153b9bd1cfa7af73e1dfa5fc29a38db702f0c0da1ead13005385fc7ef05be8"
+        },
+        {
+          "slug": "c4-核心架构组件-v42-加固",
+          "title": "**C.4. 核心架构组件 (V4.2 加固)**",
+          "start_line": 450,
+          "end_line": 462,
+          "hash": "66835a6343ecbec34ca4dcd959deaad474c5d0c31f5360837182fcac2d256166"
+        },
+        {
+          "slug": "c5-v1版本重新定义-维持v20",
+          "title": "**C.5. V1版本重新定义 (维持V2.0)**",
+          "start_line": 463,
+          "end_line": 465,
+          "hash": "b917fb56a893c334b37b0337ac29e8c44885714eb709ee5c99dd79abca82c3f9"
+        },
+        {
+          "slug": "c6-分阶段研发路线图-维持v20",
+          "title": "**C.6. 分阶段研发路线图 (维持V2.0)**",
+          "start_line": 466,
+          "end_line": 468,
+          "hash": "d3f1d147c152b13491f38ab8701d717fa98488b1872fe4263f8e9ffae510b37e"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/01_宪章_法律与哲学/02_roles/21_角色规格书_解构师_V4.1.md",
+      "checksum": "f5d65ae380a79f9e5fc43bda3aaf0f7ec41d4639ce0a71d213f115395a1d5782",
+      "mtime": 1755103582772,
+      "size": 15147,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "第一章核心哲学与战略定位",
+          "title": "**第一章：核心哲学与战略定位**",
+          "start_line": 12,
+          "end_line": 27,
+          "hash": "ba9f539f951b46576dd789c166d3fa55b5316907fc45ef8c2d636dd74a6c3cff"
+        },
+        {
+          "slug": "第二章系统架构与核心交互",
+          "title": "**第二章：系统架构与核心交互**",
+          "start_line": 28,
+          "end_line": 71,
+          "hash": "7ba89176cdf5b4c0d21a70c24a12e2a062b50eed33742dacc025ae20f26c3004"
+        },
+        {
+          "slug": "第三章核心能力与api契约",
+          "title": "**第三章：核心能力与API契约**",
+          "start_line": 72,
+          "end_line": 73,
+          "hash": "6b9f8f4f49fef0ad0c12fa4c95ecae97305c18bed964194b0f2f6aac570c8507"
+        },
+        {
+          "slug": "31-p0-a-原料质检与异步标准化-raw-material-qa-standardization",
+          "title": "**3.1. [P0-A] 原料质检与异步标准化 (Raw Material QA & Standardization)**",
+          "start_line": 74,
+          "end_line": 81,
+          "hash": "09d9a77781746a4db2215275058ae72661166248dcf39e1202db13781b6c6946"
+        },
+        {
+          "slug": "32-p0-b-l0层叙事原子化晶体化引擎-l0-narrative-atom-crystallization-engine",
+          "title": "**3.2. [P0-B] L0层叙事原子化晶体化引擎 (L0 Narrative Atom Crystallization Engine)**",
+          "start_line": 82,
+          "end_line": 129,
+          "hash": "2981fabcba5a4cd29eaad2f1bf7ea39f63403241be7a76b4825260bc8018dbee"
+        },
+        {
+          "slug": "33-p1级-上层分析引擎-upper-layer-analysis-engine",
+          "title": "**3.3. [P1级] 上层分析引擎 (Upper-Layer Analysis Engine)**",
+          "start_line": 130,
+          "end_line": 136,
+          "hash": "acac265331e56daf625ba3f9306b34b9d5a2be7133cfc6b0ab4a9e8d64d8d8ad"
+        },
+        {
+          "slug": "34-p1级-核心进化回路-异步版",
+          "title": "**3.4. [P1级] 核心进化回路 (异步版)**",
+          "start_line": 137,
+          "end_line": 142,
+          "hash": "d271cdaf356613744d9caddcf5a26b01fabf31b57eed95c52cfbe9c403411808"
+        },
+        {
+          "slug": "35-核心api与最终数据契约-v43",
+          "title": "**3.5. 核心API与最终数据契约 (V4.3)**",
+          "start_line": 143,
+          "end_line": 191,
+          "hash": "ea6600d7b328ae4fef87ed9af8954cf8e01612c30fa83eb72a13a6ddeb7c0c3f"
+        },
+        {
+          "slug": "第四章非功能性需求",
+          "title": "**第四章：非功能性需求**",
+          "start_line": 192,
+          "end_line": 207,
+          "hash": "3ee48fefc5bc81f1e902e9f869d64d017a6cebb1727036164cc76f6e364256fe"
+        },
+        {
+          "slug": "第五章你的工程契约-我必须遵守什么",
+          "title": "**第五章：你的工程契约 (我必须遵守什么？)**",
+          "start_line": 208,
+          "end_line": 218,
+          "hash": "7874f39154141f6e85756dc88ece8b37228679aa4cea25c1d9978933d091cf10"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/02_技术蓝图_契约/api_covenants/苍穹系统API契约：战役视界 V1.4.md",
+      "checksum": "756d3cd3749c62f57826e404a047f8020da5da23b26594a5653e8f49539d3571",
+      "mtime": 1755187454564,
+      "size": 11694,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "苍穹系统api契约战役视界-v14-认知架构升级与审核流程修正版",
+          "title": "**《苍穹系统API契约：战役视界 V1.4》- 认知架构升级与审核流程修正版**",
+          "start_line": 4,
+          "end_line": 10,
+          "hash": "a356b5bdbd46ed356fc14e178cf8d178a7b19c53cda905050bff1e964e290c0b"
+        },
+        {
+          "slug": "第一部分v24版核心流程图-认知架构升级版",
+          "title": "**第一部分：V2.4版核心流程图 (认知架构升级版)**",
+          "start_line": 11,
+          "end_line": 87,
+          "hash": "0a37707d13ccf49227072ab30e7d6fc72cdc98d9b4ac047a1a78ff9477f1fadc"
+        },
+        {
+          "slug": "第二部分核心api契约详解-v14-认知架构升级版",
+          "title": "**第二部分：核心API契约详解 (V1.4 认知架构升级版)**",
+          "start_line": 88,
+          "end_line": 93,
+          "hash": "b94e634ebbf7af6dadd9cb1f50bd49576e8acd3df65b188ea9709416b62a341a"
+        },
+        {
+          "slug": "契约-c11-创建章纲生成任务-调度器-情节师",
+          "title": "**契约 C1.1: 创建章纲生成任务 (调度器 -> 情节师)**",
+          "start_line": 94,
+          "end_line": 116,
+          "hash": "aaafa393e01a18459223ddf516022ee054746af231b02a55b0b9a0ce6c5d0167"
+        },
+        {
+          "slug": "契约-c111-新增-认知加载-情节师-认知加载服务",
+          "title": "**契约 C1.1.1: [新增] 认知加载 (情节师 -> 认知加载服务)**",
+          "start_line": 117,
+          "end_line": 145,
+          "hash": "b805071655baded267af4dd183e057a637357048ba4107446ed9f3610cb901df"
+        },
+        {
+          "slug": "契约-c12-任务签收-情节师-调度器",
+          "title": "**契约 C1.2: 任务签收 (情节师 -> 调度器)**",
+          "start_line": 146,
+          "end_line": 150,
+          "hash": "feaf5bd9a800afd906923793eb4f2ee5fa5a62a7b9caa0396a763e90b16960c2"
+        },
+        {
+          "slug": "契约-c13-自由创作与状态报告-循环",
+          "title": "**契约 C1.3: 自由创作与状态报告 (循环)**",
+          "start_line": 151,
+          "end_line": 164,
+          "hash": "def2e6aac5119694e88c3ffe5d9f89f5e599bed5c11329749d8c02c01e54ddf2"
+        },
+        {
+          "slug": "契约-c21-请求可执行性预审-情节师-调度器-核心修正",
+          "title": "**契约 C2.1: 请求可执行性预审 (情节师 -> 调度器) [核心修正]**",
+          "start_line": 165,
+          "end_line": 178,
+          "hash": "058274909fa0af0555381b3feb0fc3989bd0e4d5d2250ad59ff4241439eb7ef6"
+        },
+        {
+          "slug": "契约-c22-提交最终草案-情节师-调度器",
+          "title": "**契约 C2.2: 提交最终草案 (情节师 -> 调度器)**",
+          "start_line": 179,
+          "end_line": 183,
+          "hash": "ea034f3038e1b54c5d8b0d56daf774323aada7768872ca59b6bd04f5f2c2d5b4"
+        },
+        {
+          "slug": "契约-c23-一审任务分发与报告",
+          "title": "**契约 C2.3: 一审任务分发与报告**",
+          "start_line": 184,
+          "end_line": 187,
+          "hash": "4c696e422e2ef04af153b23393564dc4442403ee92a5c44e3f2d1340da1ae0ee"
+        },
+        {
+          "slug": "契约-c24-上诉流程",
+          "title": "**契约 C2.4: 上诉流程**",
+          "start_line": 188,
+          "end_line": 191,
+          "hash": "0a52600138342ff0df9c2a1e4d6f8f29cca6ab49fae0b099b0cd63504ba79ed3"
+        },
+        {
+          "slug": "契约-c31-分发章节撰写任务-调度器-创作工作坊",
+          "title": "**契约 C3.1: 分发章节撰写任务 (调度器 -> 创作工作坊)**",
+          "start_line": 192,
+          "end_line": 195,
+          "hash": "15645c762d9f1c0194d6c3763ce4d0a4680047e50a5f5c731bad17723e153b21"
+        },
+        {
+          "slug": "契约-c32-报告批次完成-创作工作坊-调度器-核心修正",
+          "title": "**契约 C3.2: 报告批次完成 (创作工作坊 -> 调度器) [核心修正]**",
+          "start_line": 196,
+          "end_line": 208,
+          "hash": "6d77874c5e1cb4834d67a1ead6dee4e8c760a71920697b885ca3e30334d3203a"
+        },
+        {
+          "slug": "契约-c33-推送待审核通知-调度器-控制塔",
+          "title": "**契约 C3.3: 推送待审核通知 (调度器 -> 控制塔)**",
+          "start_line": 209,
+          "end_line": 227,
+          "hash": "b46dce57f98667556c692288746510fffcf013921922d2336fd4956e5b54dd7f"
+        },
+        {
+          "slug": "契约-c34-提交反馈与重写指令-指挥官-调度器",
+          "title": "**契约 C3.4: 提交反馈与重写指令 (指挥官 -> 调度器)**",
+          "start_line": 228,
+          "end_line": 244,
+          "hash": "4984a85cca938d7d601a708df4cfb5c9b4b52629a605955284ed900881e7306a"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/02_技术蓝图_契约/api_covenants/苍穹系统API契约：战术视界 V1.0.md",
+      "checksum": "438ad3b286b8f1af7f7ea52b75b626c5dcde17c2cffec10b09a24991cd2e840d",
+      "mtime": 1755180210584,
+      "size": 13243,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "第一章核心哲学与交互模型-v11",
+          "title": "**第一章：核心哲学与交互模型 (V1.1)**",
+          "start_line": 18,
+          "end_line": 31,
+          "hash": "02c7478c0f9700455c6c0a09f0650f327827e56516bd95b434bc5aeae817e948"
+        },
+        {
+          "slug": "第二章核心交互序列图-v13-经磐石之鉴加固的最终版",
+          "title": "**第二章：核心交互序列图 V1.3 (经“磐石之鉴”加固的最终版)**",
+          "start_line": 32,
+          "end_line": 104,
+          "hash": "b954e85f789d842e1d20d22f701ceb006ece020a678b2c5cccb789b114af7ab1"
+        },
+        {
+          "slug": "第三章核心api契约详解-v10-加固版",
+          "title": "**第三章：核心API契约详解 (V1.0 - 加固版)**",
+          "start_line": 105,
+          "end_line": 106,
+          "hash": "74d8fb0063dfa89b4b892efc000c88997af049840e1b40de03f0fafdfac8b842"
+        },
+        {
+          "slug": "契约150-获取认知上下文-执笔者-认知加载服务",
+          "title": "**契约15.0: 获取认知上下文 (执笔者 -> 认知加载服务)**",
+          "start_line": 107,
+          "end_line": 110,
+          "hash": "d7feffb98c1232e6247766fc8fb0ed8eae02b4364a948347de41b113439609e9"
+        },
+        {
+          "slug": "契约151-请求创作简报-执笔者-守护者",
+          "title": "**契约15.1: 请求创作简报 (执笔者 -> 守护者)**",
+          "start_line": 111,
+          "end_line": 137,
+          "hash": "3817035cc811b2f2c945b9b0cfd5cdce032a4ad7e16a2dbcd14486fe95d589b1"
+        },
+        {
+          "slug": "契约160-请求艺术加工-执笔者-编舞师情欲美术师",
+          "title": "**契约16.0: 请求艺术加工 (执笔者 -> 编舞师/情欲美术师)**",
+          "start_line": 138,
+          "end_line": 169,
+          "hash": "52b801c862a9f4eff605a4e9e230eb726531cfaa93cdf863ab129023f74d53a0"
+        },
+        {
+          "slug": "契约161-查询专业知识-艺术专家-守护者",
+          "title": "**契约16.1: 查询专业知识 (艺术专家 -> 守护者)**",
+          "start_line": 170,
+          "end_line": 194,
+          "hash": "dc3096bf5b452207e5d2def5b4bcc264a6ff92d1b352e01f68b2c8b27e062384"
+        },
+        {
+          "slug": "契约170-请求自动化预审-执笔者-守护者",
+          "title": "**契约17.0: 请求自动化预审 (执笔者 -> 守护者)**",
+          "start_line": 195,
+          "end_line": 250,
+          "hash": "969bce18b8f6788c5349657b4f6dcd331d6c15007c1fa429f0fcba29dc1b2632"
+        },
+        {
+          "slug": "第四章核心健壮性协议",
+          "title": "**第四章：核心健壮性协议**",
+          "start_line": 251,
+          "end_line": 252,
+          "hash": "f59ea00567592bdadb0cb89209e6666017fa1aecc9fd86df5096bb4c26b51b31"
+        },
+        {
+          "slug": "协议162-异步回调超时与补偿协议-async-callback-timeout-compensation-protocol",
+          "title": "**协议16.2: 异步回调超时与补偿协议 (Async Callback Timeout & Compensation Protocol)**",
+          "start_line": 253,
+          "end_line": 263,
+          "hash": "97ec0f954fb69124be4611c1ccbc8fc0fd173f08cd71927a42f6007efd6fbcfc"
+        },
+        {
+          "slug": "协议163-补丁冲突解决策略-patch-conflict-resolution-strategy",
+          "title": "**协议16.3: 补丁冲突解决策略 (Patch Conflict Resolution Strategy)**",
+          "start_line": 264,
+          "end_line": 276,
+          "hash": "eaee56edc1d3d1597820d57365bbfdae5933ddb7630d9c0905789a81789be314"
+        },
+        {
+          "slug": "第五章法规与协议的强制性引用",
+          "title": "**第五章：法规与协议的强制性引用**",
+          "start_line": 277,
+          "end_line": 281,
+          "hash": "1d9c4df5607febeb9f468dcad81fa5d05d362db468b0a6f59d5c895ee5a95356"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/02_技术蓝图_契约/api_covenants/苍穹系统API契约：战略视界 V1.4.md",
+      "checksum": "0612f8c823b30a7c6312f27e7cf3a27402d1abdee9b0d4a1723dba9373ace682",
+      "mtime": 1755185880345,
+      "size": 17352,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "苍穹系统api契约战略视界-v14",
+          "title": "**《苍穹系统API契约：战略视界 V1.4》**",
+          "start_line": 3,
+          "end_line": 16,
+          "hash": "fd9c56fef7d558ceea3b6f5546c3dd7c3e6eee7beeb8029c60fa5230bd122671"
+        },
+        {
+          "slug": "第一部分v24版核心流程图-认知架构升级版",
+          "title": "**第一部分：V2.4版核心流程图 (认知架构升级版)**",
+          "start_line": 17,
+          "end_line": 118,
+          "hash": "cf3b9f62e22c961cb074c5402564bb4eb27fc430376cdb7522ee7cf02a85fc59"
+        },
+        {
+          "slug": "第二部分核心api契约详解-v14-认知架构升级版",
+          "title": "**第二部分：核心API契约详解 (V1.4 认知架构升级版)**",
+          "start_line": 119,
+          "end_line": 124,
+          "hash": "b94e634ebbf7af6dadd9cb1f50bd49576e8acd3df65b188ea9709416b62a341a"
+        },
+        {
+          "slug": "契约-s-a11-新增-认知加载-战略家-认知加载服务",
+          "title": "**契约 S-A1.1: [新增] 认知加载 (战略家 -> 认知加载服务)**",
+          "start_line": 125,
+          "end_line": 132,
+          "hash": "f361e86fa0200dd63d42cc4f0c332a5747400918af7ecc5c19c14fabb17370fc"
+        },
+        {
+          "slug": "契约-g12-启动解构任务-ui-解构师",
+          "title": "**契约 G1.2: 启动解构任务 (UI -> 解构师)**",
+          "start_line": 133,
+          "end_line": 157,
+          "hash": "eb9a17c05f29c31d1870d5e473aa10e21e14cf32a6b6730efd14911802b507a1"
+        },
+        {
+          "slug": "契约-g22-请求战前战略分析-ui-守护者",
+          "title": "**契约 G2.2: 请求战前战略分析 (UI -> 守护者)**",
+          "start_line": 158,
+          "end_line": 188,
+          "hash": "3e4dca53a089c1eab7cd28ae5c574e607978e30908aa6ba448298e95c1085b3b"
+        },
+        {
+          "slug": "契约-g23-请求战略范围风险评估-ui-守护者",
+          "title": "**契约 G2.3: 请求战略范围风险评估 (UI -> 守护者)**",
+          "start_line": 189,
+          "end_line": 216,
+          "hash": "492168ded8929c7698c48e2c94604649b97676fcd37ba3ac4a939ee9451bf468"
+        },
+        {
+          "slug": "契约-s12-创建战略规划任务-ui-调度器",
+          "title": "**契约 S1.2: 创建战略规划任务 (UI -> 调度器)**",
+          "start_line": 217,
+          "end_line": 240,
+          "hash": "8b517d1f3721216dcb617452030a247140f83cc0f27525d5cb51b7eae80e9111"
+        },
+        {
+          "slug": "契约-s15-状态切换报告-战略家-调度器",
+          "title": "**契约 S1.5: 状态切换报告 (战略家 -> 调度器)**",
+          "start_line": 241,
+          "end_line": 258,
+          "hash": "0d15692c7aaa6cd464419a02483e194d8fa50adfe3ff39603024a2a77c2e0637"
+        },
+        {
+          "slug": "契约-s21-请求可执行性预审-战略家-调度器",
+          "title": "**契约 S2.1: 请求可执行性预审 (战略家 -> 调度器)**",
+          "start_line": 259,
+          "end_line": 273,
+          "hash": "08fd91860b6f505bd6eaafbbbdbeac4737dacc2fa0d41afd522a2600d4e7f48c"
+        },
+        {
+          "slug": "契约-s23-提交审核报告-专家-调度器",
+          "title": "**契约 S2.3: 提交审核报告 (专家 -> 调度器)**",
+          "start_line": 274,
+          "end_line": 291,
+          "hash": "1830735052643224c3e11e7c698a234501e79a36b95248580894ea2da107e146"
+        },
+        {
+          "slug": "契约-s24-和-s30-上诉与仲裁",
+          "title": "**契约 S2.4 和 S3.0: 上诉与仲裁**",
+          "start_line": 292,
+          "end_line": 297,
+          "hash": "5beb6ae9732725551613cf809af32a7c93f56843d55a8bd46971408666b19188"
+        },
+        {
+          "slug": "第四部分核心自动化流程深度解析",
+          "title": "**第四部分：核心自动化流程深度解析**",
+          "start_line": 298,
+          "end_line": 299,
+          "hash": "8b3e29183f674f9ce83fade097014e5259e4679b703786aeeee991855ca4c6d7"
+        },
+        {
+          "slug": "41-节点-s24ai上诉法院工作流详解",
+          "title": "**4.1 节点 S2.4：AI上诉法院工作流详解**",
+          "start_line": 300,
+          "end_line": 374,
+          "hash": "1edf67b8afa1bdf80f18844c81f9d57fdc31bbba683ab4b4fe7563e82ced26ea"
+        },
+        {
+          "slug": "42-节点-s30指挥官最终仲裁流程详解",
+          "title": "**4.2 节点 S3.0：指挥官最终仲裁流程详解**",
+          "start_line": 375,
+          "end_line": 403,
+          "hash": "2c8a7f26df4664d66b376ef3fe2334d279928a0d7a034f0c3fa3c138ddf321e3"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/perfect_prototypes/完美原型_战术视界协作流程定义书_V1.0.md",
+      "checksum": "0ec88d358c629faa296311945dfaf96fbbcc47773958bda0494d19656c99c079",
+      "mtime": 1755584621406,
+      "size": 5458,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "1-核心架构原则",
+          "title": "1. 核心架构原则",
+          "start_line": 11,
+          "end_line": 14,
+          "hash": "16b860e6f3b52cf8656b5f668c04e655f24ad066c978afad43ab118a82ce01fa"
+        },
+        {
+          "slug": "2-核心交互序列图-v20",
+          "title": "2. 核心交互序列图 V2.0",
+          "start_line": 15,
+          "end_line": 50,
+          "hash": "ff32da20f9f349635b8e7e8815fb36575c1f807bbc630e4d099f392ef2861d22"
+        },
+        {
+          "slug": "3-事件契约清单-event-covenants",
+          "title": "3. 事件契约清单 (Event Covenants)",
+          "start_line": 51,
+          "end_line": 52,
+          "hash": "db74425d662c9a1186ea8278b69fa3b7aa9bec59ea8c1cfbb66663f35fe7c838"
+        },
+        {
+          "slug": "31-enhancementtasksdispatched-艺术加工任务已分发",
+          "title": "3.1. `EnhancementTasksDispatched` (艺术加工任务已分发)",
+          "start_line": 53,
+          "end_line": 69,
+          "hash": "e5a92efb7a7f7ebb6628ee6bf52477db73c0df16219ccdb056654f3b15e78543"
+        },
+        {
+          "slug": "32-enhancementtaskcompleted-艺术加工子任务已完成",
+          "title": "3.2. `EnhancementTaskCompleted` (艺术加工子任务已完成)",
+          "start_line": 70,
+          "end_line": 87,
+          "hash": "99cd657393d5a92e4366617de3cb6743574e1663c5df0a645dc2991b24400e50"
+        },
+        {
+          "slug": "33-aggregationsucceeded-聚合成功",
+          "title": "3.3. `AggregationSucceeded` (聚合成功)",
+          "start_line": 88,
+          "end_line": 103,
+          "hash": "b8b878c214db06cbb67327a91eadecf380419240a0452a84ba7a3bd62ff7c497"
+        },
+        {
+          "slug": "34-aggregationfailed-聚合失败",
+          "title": "3.4. `AggregationFailed` (聚合失败)",
+          "start_line": 104,
+          "end_line": 120,
+          "hash": "3d77cc80b6c0805e18f38d777739a102dca6959bbe2a8b26d07c66c58037bc2e"
+        },
+        {
+          "slug": "4-api契约清单-api-covenants",
+          "title": "4. API契约清单 (API Covenants)",
+          "start_line": 121,
+          "end_line": 122,
+          "hash": "1368274b2d035e284be852420b9981c87a25a068d6c8f2be0b5c1779e8e5aa90"
+        },
+        {
+          "slug": "41-query_specialized_knowledge",
+          "title": "4.1. `/query_specialized_knowledge`",
+          "start_line": 123,
+          "end_line": 147,
+          "hash": "1ab6fbd07194e52da959070fdc72d8a290298eefa7f1cc7b83bfc3434069e831"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/Token预算动态裁剪算法 V2.0.md",
+      "checksum": "2bbdc5f8bdd09438d7f61a4834982b9308afcce2c4cfafc3f184ad18464b6250",
+      "mtime": 1755147855863,
+      "size": 21542,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "变更概要-v20-vs-v10",
+          "title": "**变更概要 (V2.0 vs V1.0)**",
+          "start_line": 10,
+          "end_line": 11,
+          "hash": "89d8e0dc6350b605145b1a11f73266fbd68d19994ae5dd9667c8b42f44ffd92c"
+        },
+        {
+          "slug": "核心修正",
+          "title": "**🎯 核心修正**",
+          "start_line": 12,
+          "end_line": 20,
+          "hash": "2631e84731b63dcd41e4b531235f8888dac62f3a49843357cb2da62f04d3f198"
+        },
+        {
+          "slug": "1-算法目标与设计哲学",
+          "title": "**1. 算法目标与设计哲学**",
+          "start_line": 21,
+          "end_line": 22,
+          "hash": "09ec6489ad4a766bf621c6e9c2b72a9e8bf439755da1aa2535e9ba9aa89a7226"
+        },
+        {
+          "slug": "11-目标",
+          "title": "**1.1. 目标**",
+          "start_line": 23,
+          "end_line": 25,
+          "hash": "55754e4df4ebf8105c450904dce0280dd8715f1e794eb3e174bd726ea8cbd5e1"
+        },
+        {
+          "slug": "12-设计哲学",
+          "title": "**1.2. 设计哲学**",
+          "start_line": 26,
+          "end_line": 33,
+          "hash": "4589aa57938400cd872ab51ddef37f077589f94f2e486566041b8be0d6301874"
+        },
+        {
+          "slug": "2-权威算法定义-真性价比贪心策略",
+          "title": "**2. 权威算法定义 (真·性价比贪心策略)**",
+          "start_line": 34,
+          "end_line": 35,
+          "hash": "02b4a97c28dc1d1f66381b4e12d42f3c6b45ba5b2b4580f248d71a4b308dbb33"
+        },
+        {
+          "slug": "21-算法名称与分类",
+          "title": "**2.1. 算法名称与分类**",
+          "start_line": 36,
+          "end_line": 41,
+          "hash": "4f668e6a30d68b962efcd629b871266d3485fdeeb03926b5a8d4874f4c6d8158"
+        },
+        {
+          "slug": "22-输入规格-input-specification",
+          "title": "**2.2. 输入规格 (Input Specification)**",
+          "start_line": 42,
+          "end_line": 43,
+          "hash": "97f29587f33db715c524e7d292a3d382399cfcc79f5513134f2be0ff88365658"
+        },
+        {
+          "slug": "主要输入",
+          "title": "**主要输入**",
+          "start_line": 44,
+          "end_line": 59,
+          "hash": "ab1663c1d1b7c8b9c5d66d6f861952323045a374f27cad8a9d9bd103c8616064"
+        },
+        {
+          "slug": "前置条件",
+          "title": "**前置条件**",
+          "start_line": 60,
+          "end_line": 65,
+          "hash": "3a1ece79a868cc7a5355afff5ecb467cb3d3b5f3f76b98354b517392c1177ca4"
+        },
+        {
+          "slug": "23-核心算法实现",
+          "title": "**2.3. 核心算法实现**",
+          "start_line": 66,
+          "end_line": 250,
+          "hash": "b309d4a757e7c996e4b3e63835c33705ca80ba1c4313d2eb32f8e2b67054cac2"
+        },
+        {
+          "slug": "24-边界条件与异常处理",
+          "title": "**2.4. 边界条件与异常处理**",
+          "start_line": 251,
+          "end_line": 252,
+          "hash": "6f62952fc68afabdda05a1886d5e20f371c7c778d8202d76f45e3e8a584c3e36"
+        },
+        {
+          "slug": "边界条件行为",
+          "title": "**边界条件行为**",
+          "start_line": 253,
+          "end_line": 259,
+          "hash": "2c1d922e7bd97420cdc2bdf2fb156c8170513c6c576885984919051f336eff9a"
+        },
+        {
+          "slug": "异常类型定义",
+          "title": "**异常类型定义**",
+          "start_line": 260,
+          "end_line": 276,
+          "hash": "6c30df0732138d57e9a4469c1047f86cd302355a57c298b5e2e5cf53d04c1ad4"
+        },
+        {
+          "slug": "3-库级api契约",
+          "title": "**3. 库级API契约**",
+          "start_line": 277,
+          "end_line": 278,
+          "hash": "d775e18b64b0ce662d8f001d16a1cbce00ec988e4bf4dd29b4c2f094377f5918"
+        },
+        {
+          "slug": "31-主要接口",
+          "title": "**3.1. 主要接口**",
+          "start_line": 279,
+          "end_line": 343,
+          "hash": "cacc861de038a9f47193e4b19ca1d53973644a5dcf2eb7977753563438c93225"
+        },
+        {
+          "slug": "32-配置接口",
+          "title": "**3.2. 配置接口**",
+          "start_line": 344,
+          "end_line": 357,
+          "hash": "8f16a59fd8c040dac2cbaf55e67f16ed092501c44e4d4b03787266af91a78b5e"
+        },
+        {
+          "slug": "4-集成契约与依赖",
+          "title": "**4. 集成契约与依赖**",
+          "start_line": 358,
+          "end_line": 359,
+          "hash": "768767062292726f5654c57515c423d6a7f38c7eae6c9834185d65cfbf324ea0"
+        },
+        {
+          "slug": "41-与认知加载服务的契约",
+          "title": "**4.1. 与认知加载服务的契约**",
+          "start_line": 360,
+          "end_line": 361,
+          "hash": "8af6cf71901a12bc2510e4b3803f491c9892e3cde4fa76bc87e2f2213d2f8a5f"
+        },
+        {
+          "slug": "调用协议",
+          "title": "**调用协议**",
+          "start_line": 362,
+          "end_line": 393,
+          "hash": "e0d7c18cb5eec29ac93c8853cccb5e4d59d27142c0e45b6ea679341682596780"
+        },
+        {
+          "slug": "依赖要求",
+          "title": "**依赖要求**",
+          "start_line": 394,
+          "end_line": 404,
+          "hash": "3c08c7f1ece5e5299e618174642f5c33d65c58a45ebfb112fad8291287845a8d"
+        },
+        {
+          "slug": "42-错误模型与降级策略",
+          "title": "**4.2. 错误模型与降级策略**",
+          "start_line": 405,
+          "end_line": 406,
+          "hash": "489f18d59d9cc534d57e84be386f4a388d34692b11872c8afc381917d81cc85b"
+        },
+        {
+          "slug": "错误码定义",
+          "title": "**错误码定义**",
+          "start_line": 407,
+          "end_line": 417,
+          "hash": "1bb9f0789b4dd21d5eb509d3b11bb61d075769c24ec8f882d23ce71ec9778ab5"
+        },
+        {
+          "slug": "降级与回退策略",
+          "title": "**降级与回退策略**",
+          "start_line": 418,
+          "end_line": 425,
+          "hash": "8fed341ab4e1e0eb8a7d8feff5466da45a19efe8533560d883f6bf686b0252be"
+        },
+        {
+          "slug": "5-性能保证与sla",
+          "title": "**5. 性能保证与SLA**",
+          "start_line": 426,
+          "end_line": 427,
+          "hash": "5f3aaab11493409dad05650911bdb28f6b82e801ab89628276557814aaa7030f"
+        },
+        {
+          "slug": "51-性能指标",
+          "title": "**5.1. 性能指标**",
+          "start_line": 428,
+          "end_line": 433,
+          "hash": "e8a3e79814cd529eb311daacee2fe720927e6dbe5edc25437a98ffd4be7a0a0c"
+        },
+        {
+          "slug": "52-sla承诺",
+          "title": "**5.2. SLA承诺**",
+          "start_line": 434,
+          "end_line": 445,
+          "hash": "3b1887d3315ce501e5582fd15fb3b4bce85f41445d8f86350e8663c1502744fb"
+        },
+        {
+          "slug": "6-测试用例与验收标准",
+          "title": "**6. 测试用例与验收标准**",
+          "start_line": 446,
+          "end_line": 447,
+          "hash": "2a571abd1ad453afb4a435a1e169b31552bf418bf2299f93b4d36161cc272f45"
+        },
+        {
+          "slug": "61-核心测试用例",
+          "title": "**6.1. 核心测试用例**",
+          "start_line": 448,
+          "end_line": 449,
+          "hash": "44ec7cf3ebbde8fe98227c9a6d17617fbe69331c26659b9be9b4552df4bc2e7a"
+        },
+        {
+          "slug": "test-case-1-基础性价比排序",
+          "title": "**Test Case 1: 基础性价比排序**",
+          "start_line": 450,
+          "end_line": 467,
+          "hash": "29c830019d48daf620965e359c3f5604187348b8165d452926e26f921ae6ca72"
+        },
+        {
+          "slug": "test-case-2-边界条件-空预算",
+          "title": "**Test Case 2: 边界条件 - 空预算**",
+          "start_line": 468,
+          "end_line": 474,
+          "hash": "9821c8d313e38cbf833f6dc09ef8c2c718f74e99436cb260ec4687952a8d28ae"
+        },
+        {
+          "slug": "test-case-3-稳定排序一致性",
+          "title": "**Test Case 3: 稳定排序一致性**",
+          "start_line": 475,
+          "end_line": 492,
+          "hash": "90d72966a3517875d50528c5f964f52d934892626174dca3af7aabce2f7a1ad8"
+        },
+        {
+          "slug": "62-验收标准",
+          "title": "**6.2. 验收标准**",
+          "start_line": 493,
+          "end_line": 494,
+          "hash": "62d3ecc457344d65c1201e9bd5de2d049ad99f3602cb21d05141e7326f24cea8"
+        },
+        {
+          "slug": "功能正确性",
+          "title": "**功能正确性**",
+          "start_line": 495,
+          "end_line": 501,
+          "hash": "d429e9395fa8ec39956929bde9a5cc155d2c0119189e097fb316ba93bb96f7e0"
+        },
+        {
+          "slug": "性能要求",
+          "title": "**性能要求**",
+          "start_line": 502,
+          "end_line": 507,
+          "hash": "f4d55daa1b782f5f7e030395d6c72397c9d6bb3be6442f20c3d8955055bcc53b"
+        },
+        {
+          "slug": "鲁棒性",
+          "title": "**鲁棒性**",
+          "start_line": 508,
+          "end_line": 515,
+          "hash": "56d621d1982afe86e28e3cdf91e006e32dcf407a02af3c34e9246758f4723e89"
+        },
+        {
+          "slug": "7-可观测性与运维",
+          "title": "**7. 可观测性与运维**",
+          "start_line": 516,
+          "end_line": 517,
+          "hash": "7c0725594c410d4a5c3d316ea7aec0785f8ad771a315caa414cd48c791b1974a"
+        },
+        {
+          "slug": "71-关键指标-metrics",
+          "title": "**7.1. 关键指标 (Metrics)**",
+          "start_line": 518,
+          "end_line": 536,
+          "hash": "9c17b0f930f621822b5c0bcd2362d9f543d4091facf77314471a88bc92d5645f"
+        },
+        {
+          "slug": "72-决策日志规格",
+          "title": "**7.2. 决策日志规格**",
+          "start_line": 537,
+          "end_line": 566,
+          "hash": "725991fe7e3d992d50ca40257e78b620cbac6e63c260ff71126c963b27265b6e"
+        },
+        {
+          "slug": "8-v11-演进与扩展点",
+          "title": "**8. V1.1 演进与扩展点**",
+          "start_line": 567,
+          "end_line": 568,
+          "hash": "ad65cb7dbd68b72f8ff124b70c3a2e711142ee39cac4c3f53e882bc42477ab52"
+        },
+        {
+          "slug": "81-可插拔策略接口-spi",
+          "title": "**8.1. 可插拔策略接口 (SPI)**",
+          "start_line": 569,
+          "end_line": 602,
+          "hash": "2967c35ac9af131da7b13d8dd62422b82cd37b861c042132aabadd39bb5ffeb2"
+        },
+        {
+          "slug": "82-v11-规划特性",
+          "title": "**8.2. V1.1 规划特性**",
+          "start_line": 603,
+          "end_line": 611,
+          "hash": "d02adfd6a98d4ebf4dc739a07757b7fcdfb82a6ddf23dbf9e98ebb48f88af8c7"
+        },
+        {
+          "slug": "9-兼容性与迁移",
+          "title": "**9. 兼容性与迁移**",
+          "start_line": 612,
+          "end_line": 613,
+          "hash": "c604adcbfef5a058356f6090ec4dbabc2d8d6149c6e195052ba8c1148910c758"
+        },
+        {
+          "slug": "91-从v10迁移步骤",
+          "title": "**9.1. 从V1.0迁移步骤**",
+          "start_line": 614,
+          "end_line": 620,
+          "hash": "fae70076cda970aca99507075ea6a762469198233350128d373a722d5e290113"
+        },
+        {
+          "slug": "92-向后兼容保证",
+          "title": "**9.2. 向后兼容保证**",
+          "start_line": 621,
+          "end_line": 628,
+          "hash": "e8bd716ceff4004bb08d8132834e3bc2c0e5f988b795e01741d178524fae840d"
+        },
+        {
+          "slug": "10-总结与检查清单",
+          "title": "**10. 总结与检查清单**",
+          "start_line": 629,
+          "end_line": 630,
+          "hash": "c1097ccdb3e141fe892b65875d3f0c27d4da49515d7bf6370252fe5aa154143c"
+        },
+        {
+          "slug": "101-v20解决的关键问题",
+          "title": "**10.1. V2.0解决的关键问题** ✅",
+          "start_line": 631,
+          "end_line": 637,
+          "hash": "9a871fb07781ff013f1c553af64b603f29d1a63f6c0832eae62bad114e22af43"
+        },
+        {
+          "slug": "102-技术债务清零",
+          "title": "**10.2. 技术债务清零** ✅",
+          "start_line": 638,
+          "end_line": 643,
+          "hash": "2167d99f09bf42d6ccaedc46e6131c41bad3154249d36af7fb379ea54670b772"
+        },
+        {
+          "slug": "103-工程化成熟度评估",
+          "title": "**10.3. 工程化成熟度评估**",
+          "start_line": 644,
+          "end_line": 649,
+          "hash": "8ad80c318af626d909cc4f5292f6d313124f3a66896b77c37646c36428ae6ca9"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/《定义》五层记忆上下文模型.md",
+      "checksum": "f5e5f5d86b3227ad68c5e69e465b880b86ceb8eda396d8e105c37553b5141d47",
+      "mtime": 1755090311679,
+      "size": 3723,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "1-核心定义",
+          "title": "**1. 核心定义**",
+          "start_line": 9,
+          "end_line": 33,
+          "hash": "01033bfea41bcfb345e99301dc7f070e9aeac98fd34f9a114f05970847ea227e"
+        },
+        {
+          "slug": "2-各层级详解",
+          "title": "**2. 各层级详解**",
+          "start_line": 34,
+          "end_line": 64,
+          "hash": "2a851d844718fbafb3c0f28951d57d983adee1772842e7f9a409d4df04b587d2"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/《法则测试框架技术方案 V1.1（PoC落地版）》.md",
+      "checksum": "527a34b837eac460f5e3d1277b12a209af5fd4cbf855d2bc27b44b8c22f7be28",
+      "mtime": 1755149612803,
+      "size": 7699,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "1-目标与设计原则",
+          "title": "1. 目标与设计原则",
+          "start_line": 11,
+          "end_line": 17,
+          "hash": "bfb8f166cc0ed27bcc704557cd724bec33f12e6d83ef21aa8db3151441ac53fc"
+        },
+        {
+          "slug": "2-目录结构与组件",
+          "title": "2. 目录结构与组件",
+          "start_line": 18,
+          "end_line": 29,
+          "hash": "d569aca8ca4f627027d4114f5570626771a0910db89b6d67b0f0bea824cbcfb0"
+        },
+        {
+          "slug": "3-核心流程runner",
+          "title": "3. 核心流程（Runner）",
+          "start_line": 30,
+          "end_line": 48,
+          "hash": "67e4506451f1c75001b5ddc9575e87261edabc1de1f462ab8497db17d8b66ad1"
+        },
+        {
+          "slug": "4-数据模型与schema",
+          "title": "4. 数据模型与Schema",
+          "start_line": 49,
+          "end_line": 50,
+          "hash": "54a393f5ca4b7a487aa7516d4ecfa7c96079384dde31795aec12646def6a936c"
+        },
+        {
+          "slug": "41-法则yaml建议约束",
+          "title": "4.1 法则YAML（建议约束）",
+          "start_line": 51,
+          "end_line": 60,
+          "hash": "d9829f259c446a7f505fcff235e250b7d0406b533a065f22e58294c083f0ca89"
+        },
+        {
+          "slug": "42-测试场景schema已实现",
+          "title": "4.2 测试场景Schema（已实现）",
+          "start_line": 61,
+          "end_line": 68,
+          "hash": "ec947cc626eb492ef6dd73a882b163108924f511f2a2dd429e059f61f0bf013e"
+        },
+        {
+          "slug": "5-断言库api列表poc内置",
+          "title": "5. 断言库API列表（PoC内置）",
+          "start_line": 69,
+          "end_line": 102,
+          "hash": "4da2664f15ad929d72e2935f91d5e8d9da02187518347655e39c6fec582507ea"
+        },
+        {
+          "slug": "6-报告与指标",
+          "title": "6. 报告与指标",
+          "start_line": 103,
+          "end_line": 110,
+          "hash": "69a196cb422202d807a215d16c9bf480a824f7555d5e1a90173a27e1f71d10ca"
+        },
+        {
+          "slug": "7-运行与集成",
+          "title": "7. 运行与集成",
+          "start_line": 111,
+          "end_line": 119,
+          "hash": "c89f0a62fb14ac714e139dacb8f41cfc11ef6055e3004a9aba883e7f5ef85a5f"
+        },
+        {
+          "slug": "8-路线图roadmap",
+          "title": "8. 路线图（Roadmap）",
+          "start_line": 120,
+          "end_line": 136,
+          "hash": "6093eeeca427d49c2c549774ef8c5030119004571798f380a8e747367b31d65b"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/《苍穹契约注册与赋能中心技术规格书 V1.0》.md",
+      "checksum": "204411ead8b3f6ec4de2f665cd7695bcf7d1f0f8cc9c743aa3c2b3077c310b3c",
+      "mtime": 1755499644516,
+      "size": 6261,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "第一章核心哲学与远景使命",
+          "title": "**第一章：核心哲学与远景使命**",
+          "start_line": 10,
+          "end_line": 11,
+          "hash": "0422bf3d64e69d6d0d9d80eb6e79aab851ba2ff32353eedabf62461dc392ba01"
+        },
+        {
+          "slug": "11-核心哲学从强制执行到设计赋能",
+          "title": "**1.1. 核心哲学：从“强制执行”到“设计赋能”**",
+          "start_line": 12,
+          "end_line": 14,
+          "hash": "850743e84205159afd171458cf3e454431e7d58fe2c8277c23cd6c595d4028b6"
+        },
+        {
+          "slug": "12-远景使命",
+          "title": "**1.2. 远景使命**",
+          "start_line": 15,
+          "end_line": 19,
+          "hash": "76fa699440becdd363c6de9e95fd9bad5ba5de02c8442f5186ef961a7b01064a"
+        },
+        {
+          "slug": "第二章系统架构总览",
+          "title": "**第二章：系统架构总览**",
+          "start_line": 20,
+          "end_line": 62,
+          "hash": "41e71e523886d8352024a3c1d42af278b94160da93bc49254c4cd34ebe92f101"
+        },
+        {
+          "slug": "第三章核心功能模块",
+          "title": "**第三章：核心功能模块**",
+          "start_line": 63,
+          "end_line": 64,
+          "hash": "f062e7c5acf7e7f463b70fec5f6887e1dddc3eaaaee70ba273201b34bc70b152"
+        },
+        {
+          "slug": "31-契约注册与版本管理服务",
+          "title": "**3.1. 契约注册与版本管理服务**",
+          "start_line": 65,
+          "end_line": 71,
+          "hash": "8838b0e9ca34a25f945879579f311274dee4e4d60c9517c6f6e514b543a26058"
+        },
+        {
+          "slug": "32-分级治理引擎-契约看门狗",
+          "title": "**3.2. 分级治理引擎 (“契约看门狗”)**",
+          "start_line": 72,
+          "end_line": 80,
+          "hash": "3d0cfacf7aa971b307eb167590d855069945550c6490af5a3f5bce6469bd5cc7"
+        },
+        {
+          "slug": "33-设计赋能服务",
+          "title": "**3.3. 设计赋能服务**",
+          "start_line": 81,
+          "end_line": 89,
+          "hash": "bfde139ec3d8a772cef50a5ada2ef7837525816a7466941158c3c3b7c15e0102"
+        },
+        {
+          "slug": "34-依赖关系分析服务-v11-新增",
+          "title": "**3.4. 依赖关系分析服务 (V1.1 新增)**",
+          "start_line": 90,
+          "end_line": 116,
+          "hash": "22aeb82865505ef094a95c8992e25a10e4fa4170844313a79101304b5c9480f3"
+        },
+        {
+          "slug": "第四章开发者体验dx工具链规格",
+          "title": "**第四章：开发者体验（DX）工具链规格**",
+          "start_line": 117,
+          "end_line": 118,
+          "hash": "09bdf83fb33c30154b1220b38c9739cedd7c7be24e523bb4628be90d998e404e"
+        },
+        {
+          "slug": "41-ide集成插件-vscode",
+          "title": "**4.1. IDE集成插件 (VSCode)**",
+          "start_line": 119,
+          "end_line": 122,
+          "hash": "cf1575dc7626c0beef3fb467723aa0d472516cca0b69cdfc80a1959f73bbab51"
+        },
+        {
+          "slug": "42-本地契约模拟器-cli",
+          "title": "**4.2. 本地契约模拟器 (CLI)**",
+          "start_line": 123,
+          "end_line": 126,
+          "hash": "66e8910fe0886acdf28df6e3cd034ff7183593c8f1d165d5025152f011693ee0"
+        },
+        {
+          "slug": "43-可操作的错误报告",
+          "title": "**4.3. 可操作的错误报告**",
+          "start_line": 127,
+          "end_line": 142,
+          "hash": "8312118fd94999c0367d32101e74e3f99cbc6a1b9c16f394d6409efb41b16e0f"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/《苍穹系统契约演进与兼容性策略 V0.1》.md",
+      "checksum": "af4a80efff6e143dffb72c84fa71747b40793bf9aa83cbff3bf27b9728b26a92",
+      "mtime": 1755069844934,
+      "size": 4637,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "第一章核心原则",
+          "title": "**第一章：核心原则**",
+          "start_line": 10,
+          "end_line": 17,
+          "hash": "6f83fb73c345ddff57c5ad0345b25306074ef66bcb91c326e76c9186d6155792"
+        },
+        {
+          "slug": "第二章版本号系统",
+          "title": "**第二章：版本号系统**",
+          "start_line": 18,
+          "end_line": 27,
+          "hash": "a0e30e025164b75618c164e85b2cf7933a3fff2325765567b934147d3d239c50"
+        },
+        {
+          "slug": "第三章兼容性级别权威定义-附带示例",
+          "title": "**第三章：兼容性级别权威定义 (附带示例)**",
+          "start_line": 28,
+          "end_line": 29,
+          "hash": "522d65c0ae749230a7b4cfaa9c5f777fd0e50bd5764cceb53777ee4068d0fb72"
+        },
+        {
+          "slug": "31-向后兼容的变更-backward-compatible-changes-minor-版本升级",
+          "title": "**3.1 向后兼容的变更 (Backward-Compatible Changes) - (MINOR 版本升级)**",
+          "start_line": 30,
+          "end_line": 47,
+          "hash": "62b494cc2b7654563d89eeebb129d5a4043237ed987d5ba5ab1de4d06c557f10"
+        },
+        {
+          "slug": "32-破坏性变更-breaking-changes-major-版本升级",
+          "title": "**3.2 破坏性变更 (Breaking Changes) - (MAJOR 版本升级)**",
+          "start_line": 48,
+          "end_line": 72,
+          "hash": "864486e811d7d4729b94be19a5b86f90fcf460cc34aadcef8cc1ccd02006970a"
+        },
+        {
+          "slug": "第四章契约演进策略",
+          "title": "**第四章：契约演进策略**",
+          "start_line": 73,
+          "end_line": 80,
+          "hash": "f248835f79597deaae5c280e00b6c997b6b6f3a6284b0c6679899500f03b3ce2"
+        },
+        {
+          "slug": "第五章多版本共存与服务日落政策",
+          "title": "**第五章：多版本共存与服务日落政策**",
+          "start_line": 81,
+          "end_line": 87,
+          "hash": "db784f9ca50a49b073c50ef70255044b10602d8cc973903869f40fc6d000210f"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/思想之翼”知识库YAML化工程任务书.md",
+      "checksum": "fdaeaf89ac4d409989d8cd2815fce7f096be2506302ee63da0c3249e0aa00476",
+      "mtime": 1755241510525,
+      "size": 25491,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "1-任务背景与战略意图",
+          "title": "**1. 任务背景与战略意图**",
+          "start_line": 15,
+          "end_line": 20,
+          "hash": "70899e312b6f1d307e9e355838efe0757c6ff8bdd7f602f0f53c57e7c016ab31"
+        },
+        {
+          "slug": "yaml与md的职责分离原则",
+          "title": "**YAML与MD的职责分离原则**",
+          "start_line": 21,
+          "end_line": 23,
+          "hash": "a5d8bf0accb27c6d816c80942d70458dd6b2ae483d1c75de6a70700f3529ef0e"
+        },
+        {
+          "slug": "2-核心挑战与再澄清如何100还原思想之翼",
+          "title": "**2. 核心挑战与再澄清：如何100%还原“思想之翼”？**",
+          "start_line": 24,
+          "end_line": 92,
+          "hash": "83c82f9ea39a88eb56ff24cdf9c0e5ec9c39146228b051be6215043dcd5b498f"
+        },
+        {
+          "slug": "最终法则分类体系-v20",
+          "title": "**最终法则分类体系 V2.0**",
+          "start_line": 93,
+          "end_line": 103,
+          "hash": "86d057fe5d7974bee9d71eaf9e18dfd72a93b7e15dbf6b48e1781c840655c749"
+        },
+        {
+          "slug": "3-v10阶段核心任务首批30个核心法则的yaml化",
+          "title": "3. V1.0阶段核心任务：首批30个核心法则的YAML化",
+          "start_line": 104,
+          "end_line": 107,
+          "hash": "96519a4158585bfffb0510987ebfaf2eedfb1a6a1705821821dff10cd9a6f291"
+        },
+        {
+          "slug": "工作优先级与清单",
+          "title": "**工作优先级与清单**",
+          "start_line": 108,
+          "end_line": 109,
+          "hash": "b0096e7cd9ba3ca4257b9feb807419cc099d61b2ee1050e5b9c34318aad6fac4"
+        },
+        {
+          "slug": "最终任务清单-2929-100覆盖",
+          "title": "**最终任务清单 (29/29) - 100%覆盖**",
+          "start_line": 110,
+          "end_line": 189,
+          "hash": "66cc7bfa18de1e3770a435ec3e59cb01ba227259a54eab3db579c0c9aa22aedc"
+        },
+        {
+          "slug": "4-格式规范与交付要求",
+          "title": "**4. 格式规范与交付要求**",
+          "start_line": 190,
+          "end_line": 198,
+          "hash": "d1f8830304d77b4455e7b595caa0138c532d9bfec19bb999f7de571b851ba06d"
+        },
+        {
+          "slug": "yaml-schema范例",
+          "title": "**YAML Schema范例**",
+          "start_line": 199,
+          "end_line": 253,
+          "hash": "af681a3be9a7a39076a77b0825db21d847141ce2787c51cd068ad2081b727c0b"
+        },
+        {
+          "slug": "gamemodel-和-principle-类型范例",
+          "title": "**GameModel 和 Principle 类型范例**",
+          "start_line": 254,
+          "end_line": 257,
+          "hash": "0d4a2cc3a94c3e07732ee3e7ca6056ce8a4b87b6252a9d1a4ee6dad4131b0465"
+        },
+        {
+          "slug": "gamemodel-类型范例-gamemodel_stairwell_v1yml",
+          "title": "**`GameModel` 类型范例 (`gamemodel_stairwell_v1.yml`)**",
+          "start_line": 258,
+          "end_line": 311,
+          "hash": "1e3fed58720809de5806f458f0a99d179ad93f9534d9a9b2ce457e92a1c42bec"
+        },
+        {
+          "slug": "principle-类型范例-principle_7_3_will_balance_v1yml",
+          "title": "**`Principle` 类型范例 (`principle_7_3_will_balance_v1.yml`)**",
+          "start_line": 312,
+          "end_line": 352,
+          "hash": "3ecacc7c0dcfb50f7d91b15d67af296b87772bac47f3d2766b9d3e6cfdcef2eb"
+        },
+        {
+          "slug": "principle-类型新增范例-principle_splicing_composition_v1yml",
+          "title": "**`Principle` 类型新增范例 (`principle_splicing_composition_v1.yml`)",
+          "start_line": 353,
+          "end_line": 408,
+          "hash": "9b03de5e0ac7be2b052b48cda558c67baa040577ac1634e86cd586be3cdb4c44"
+        },
+        {
+          "slug": "5-交付与验收",
+          "title": "**5. 交付与验收**",
+          "start_line": 409,
+          "end_line": 425,
+          "hash": "b88b239358d3a09867c47cce880ddd5c4771bc74734eb8353789ce4de7cecd2e"
+        },
+        {
+          "slug": "6-契约治理与生命周期管理",
+          "title": "**6. 契约治理与生命周期管理**",
+          "start_line": 426,
+          "end_line": 434,
+          "hash": "6570eb9e2bc7f123f8f12a252bd87088aed3f622620889e45279b15140427213"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/系统服务_LLM网关技术规格书 V1.0.md",
+      "checksum": "4e756e33a45f2a7f632476c1be8ced1e563a2952e1c41a6a7ca88cd9fa68d602",
+      "mtime": 1755067010443,
+      "size": 8193,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "目录",
+          "title": "📋 **目录**",
+          "start_line": 10,
+          "end_line": 19,
+          "hash": "57d1b5771ef4f3140eb287ca4889cddda82cf3feacd5e9ac8726a6c467d476f9"
+        },
+        {
+          "slug": "1-核心职责与定位",
+          "title": "**1. 核心职责与定位**",
+          "start_line": 20,
+          "end_line": 29,
+          "hash": "cd196464b8da16e9af1ed1c21aabe53ed4b43204501faab25cfed13f4aab01a9"
+        },
+        {
+          "slug": "2-系统架构",
+          "title": "**2. 系统架构**",
+          "start_line": 30,
+          "end_line": 31,
+          "hash": "6ff366ef3c70a3ae0493b9fa8902736573ba7348b19d720f054a2df38528391f"
+        },
+        {
+          "slug": "21-架构概览",
+          "title": "**2.1 架构概览**",
+          "start_line": 32,
+          "end_line": 56,
+          "hash": "0a8c0ec168f9a44aaccfc79ce17cb3b33b6365970feaf9be294998b4a68d919c"
+        },
+        {
+          "slug": "3-核心功能与api",
+          "title": "**3. 核心功能与API**",
+          "start_line": 57,
+          "end_line": 58,
+          "hash": "82f6284256c4e8ab19997dd8fda9774cd33a349ecd1d5e6b365dee2c0d18bafb"
+        },
+        {
+          "slug": "31-统一调用接口",
+          "title": "**3.1 统一调用接口**",
+          "start_line": 59,
+          "end_line": 66,
+          "hash": "028262b6a258927df62e6025f953e94c346dc23d86ffd4c292bc12afde812443"
+        },
+        {
+          "slug": "请求体-schema",
+          "title": "**请求体 Schema**",
+          "start_line": 67,
+          "end_line": 88,
+          "hash": "2a7cff79e94a78b3edab0063276e358402ab964f21069aa4ccdb07dcdadc72c2"
+        },
+        {
+          "slug": "32-动态路由逻辑-身份感知增强",
+          "title": "**3.2 动态路由逻辑 (身份感知增强)**",
+          "start_line": 89,
+          "end_line": 90,
+          "hash": "8fa2e99a8ecd21f589ba1eb626ba0b6ca77b90981371fe3964de348ded629964"
+        },
+        {
+          "slug": "路由决策表",
+          "title": "**路由决策表**",
+          "start_line": 91,
+          "end_line": 97,
+          "hash": "fbd72a73d4e1d2b8b5f7a263b9ae911acfa51c9a5732576b4e6e0659f10c5e60"
+        },
+        {
+          "slug": "路由流程",
+          "title": "**路由流程**",
+          "start_line": 98,
+          "end_line": 114,
+          "hash": "bed5cd7eaaaa73034cb46c73ce917269325fedfedde92075b4fd9de02ff96cb9"
+        },
+        {
+          "slug": "33-协议强制执行",
+          "title": "**3.3 协议强制执行**",
+          "start_line": 115,
+          "end_line": 124,
+          "hash": "e931ef123982c32671b0f4f633769f78da5fe4acb00e114686cee4ed40baf07d"
+        },
+        {
+          "slug": "4-配置管理",
+          "title": "**4. 配置管理**",
+          "start_line": 125,
+          "end_line": 126,
+          "hash": "c4408f20e3f641fe944caebbf4d75ecf355de6198340c56cf48785e02f498b85"
+        },
+        {
+          "slug": "41-配置存储结构",
+          "title": "**4.1 配置存储结构**",
+          "start_line": 127,
+          "end_line": 156,
+          "hash": "54424e2ecf51f40ce41256c37ce187db95b82efe49f47c975f15d132fbecd130"
+        },
+        {
+          "slug": "42-配置热加载机制",
+          "title": "**4.2 配置热加载机制**",
+          "start_line": 157,
+          "end_line": 164,
+          "hash": "2e86552868a91ac67f02580204d148c06b130575c0a310e13eee05d16b9c6456"
+        },
+        {
+          "slug": "5-监控与审计",
+          "title": "**5. 监控与审计**",
+          "start_line": 165,
+          "end_line": 166,
+          "hash": "e725dbd759433e77db2e9dc84224f6d69f2770c376abaf5d66f390e1acb4a1a6"
+        },
+        {
+          "slug": "51-日志记录规范",
+          "title": "**5.1 日志记录规范**",
+          "start_line": 167,
+          "end_line": 181,
+          "hash": "3c95efd2a5d0fe4e917ad1efece06fe9da110d4c87423c5f42e6deefcbdc6e97"
+        },
+        {
+          "slug": "52-关键指标监控",
+          "title": "**5.2 关键指标监控**",
+          "start_line": 182,
+          "end_line": 200,
+          "hash": "9c7425e392bf0086944707c43a3fc0b5db18ceea41785c9019cdb644bdb9d72b"
+        },
+        {
+          "slug": "6-安全与合规",
+          "title": "**6. 安全与合规**",
+          "start_line": 201,
+          "end_line": 202,
+          "hash": "3b29bd156b12029c7c772e90d0cbc25ca9e56fd3f94fe9890d10ec43f654e1ec"
+        },
+        {
+          "slug": "61-api密钥管理",
+          "title": "**6.1 API密钥管理**",
+          "start_line": 203,
+          "end_line": 207,
+          "hash": "abfe75216e57eb0cf380fe1bb711177de16f425ee6ef7929bcf46d020a08b5c7"
+        },
+        {
+          "slug": "62-请求限流",
+          "title": "**6.2 请求限流**",
+          "start_line": 208,
+          "end_line": 219,
+          "hash": "ff77cbdeb1388e01a9fe11b23081fac69f18cd4cd88c4197ae6402b30cf75d01"
+        },
+        {
+          "slug": "附录a版本演进记录",
+          "title": "**附录A：版本演进记录**",
+          "start_line": 220,
+          "end_line": 232,
+          "hash": "70ae559af00ae1894e74e155a10840a04c949d0120eab3c53ef5d2f58dc3c272"
+        },
+        {
+          "slug": "7-契约治理与生命周期管理",
+          "title": "**7. 契约治理与生命周期管理**",
+          "start_line": 233,
+          "end_line": 243,
+          "hash": "de9f584093fcd156fbc3e4dacdf59ca6362ef78a13b0f85706836f8e08af09c9"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/系统服务_事件驱动架构技术规格书_V0.1.md",
+      "checksum": "cb794deb5cfea2a82030124d25197b14ebe552db3d37f7322329024d4d9a09b1",
+      "mtime": 1755571661407,
+      "size": 7542,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "1-核心哲学消灭易碎状态",
+          "title": "1. 核心哲学：消灭易碎状态",
+          "start_line": 10,
+          "end_line": 19,
+          "hash": "6d520f2c86b2fdb9cd37c8aa796d837b4b8cd497873d1a67c8a5b9403e5d8bbb"
+        },
+        {
+          "slug": "2-核心架构事件溯源-cqrs",
+          "title": "2. 核心架构：事件溯源 + CQRS",
+          "start_line": 20,
+          "end_line": 30,
+          "hash": "ca3c2be87cb90586389dce5351f42a58fcedb2c8c089c4028cc1428f016253c0"
+        },
+        {
+          "slug": "3-v10-核心事件流与数据契约",
+          "title": "3. V1.0 核心事件流与数据契约",
+          "start_line": 31,
+          "end_line": 32,
+          "hash": "68c069b3f97197aff47803a835217fc2f49cfc0121133d7eb462e7ca0b5f6e7c"
+        },
+        {
+          "slug": "31-交互序列图",
+          "title": "3.1. 交互序列图",
+          "start_line": 33,
+          "end_line": 71,
+          "hash": "a843162ab2ef7ad1bae73b8708f8c0d6e6dd0855cc417d7e0074a67f28450c8d"
+        },
+        {
+          "slug": "32-核心事件数据契约-cloudevents-格式",
+          "title": "3.2. 核心事件数据契约 (CloudEvents 格式)",
+          "start_line": 72,
+          "end_line": 115,
+          "hash": "22ea92e24577bc0729a51f8a7fb757a0cfca5b95557bc321671cc58a4708812a"
+        },
+        {
+          "slug": "4-新增-协作节律层-collaboration-cadence-layer",
+          "title": "4. [新增] 协作节律层 (Collaboration Cadence Layer)",
+          "start_line": 116,
+          "end_line": 130,
+          "hash": "82ac9467d444e0e27bf80b9eae38eac45edd851716e5ef6263f6a622cca1c258"
+        },
+        {
+          "slug": "5-新增-分布式追踪与可观测性",
+          "title": "5. [新增] 分布式追踪与可观测性",
+          "start_line": 131,
+          "end_line": 147,
+          "hash": "5dadfadad95286d8e5d7eb00e9734fb862100f670caf495f56f919c0232fc517"
+        },
+        {
+          "slug": "6-下一步行动",
+          "title": "6. 下一步行动",
+          "start_line": 148,
+          "end_line": 152,
+          "hash": "a2ef0874f7ed12542a1accf81a4476af28643d59db5d7507bfc42cd17868f425"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/系统服务_苍穹控制塔UI_UX设计白皮书 V1.1.md",
+      "checksum": "09918d1104551e3966892c41295634b6177d80989e0a297782b85646e3b45824",
+      "mtime": 1755339398628,
+      "size": 13925,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "行动一深度起草系统服务苍穹控制塔uiux设计白皮书-v11",
+          "title": "**行动一：深度起草《系统服务：苍穹控制塔UI/UX设计白皮书 V1.1》**",
+          "start_line": 5,
+          "end_line": 11,
+          "hash": "df4b480335dbd9a2c96259f3d05a47160e1bc7f44631351f0496f9e8fa146904"
+        },
+        {
+          "slug": "1-最高设计哲学指挥官的抽象掌控感",
+          "title": "**1. 最高设计哲学：指挥官的“抽象掌控感”**",
+          "start_line": 12,
+          "end_line": 21,
+          "hash": "01e9fab5a6375ff91e028cf7a0afab5809efb4a8f81f5e1ad77ae705d46515cf"
+        },
+        {
+          "slug": "2-核心功能模块深度解析",
+          "title": "**2. 核心功能模块深度解析**",
+          "start_line": 22,
+          "end_line": 23,
+          "hash": "c9e9f46968291460b8595b5fdc961b2e562bcc81379f4e808d02413b3e6cb949"
+        },
+        {
+          "slug": "21-模块一项目启动器-project-launcher",
+          "title": "**2.1. 模块一：项目启动器 (Project Launcher)**",
+          "start_line": 24,
+          "end_line": 48,
+          "hash": "14dff08d6bcb2ee1decce355621754fb26c1a19ac91807b5269f8a2792b5d43e"
+        },
+        {
+          "slug": "22-模块二抽象化项目仪表盘-abstract-dashboard",
+          "title": "**2.2. 模块二：抽象化项目仪表盘 (Abstract Dashboard)**",
+          "start_line": 49,
+          "end_line": 86,
+          "hash": "59dba16b3b144c4a18816774f24fb701a4f127bf21f41206dbbf93152550dbcb"
+        },
+        {
+          "slug": "23-模块三决策与仲裁中心-decision-arbitration-center",
+          "title": "**2.3. 模块三：决策与仲裁中心 (Decision & Arbitration Center)**",
+          "start_line": 87,
+          "end_line": 109,
+          "hash": "38aad12d96567977390e54c56191c202ed2cae5ac9b059c6b978ee481c387749"
+        },
+        {
+          "slug": "24-模块四系统管理中心-system-admin-center",
+          "title": "**2.4. 模块四：系统管理中心 (System Admin Center)**",
+          "start_line": 110,
+          "end_line": 134,
+          "hash": "9de9f8da6572fc37154b9b30bee96c38fac2c145a077eaa24d3be2b6a4812234"
+        },
+        {
+          "slug": "3-自动化变更可观测性中心-v12-自动化升级",
+          "title": "**3. 自动化变更可观测性中心 [V1.2 自动化升级]**",
+          "start_line": 135,
+          "end_line": 161,
+          "hash": "f64ff744d68f83d48d8f1d3894d48ced5f16c0126b85b288e7bea29879e7c632"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/系统服务_苍穹系统任务型AI状态机模型定义 V2.0.md",
+      "checksum": "a43dbcc3ff1deadd7689f44a33ca3707a457f073be047542215df0e8075b2f04",
+      "mtime": 1754996815585,
+      "size": 4907,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "苍穹系统任务型ai状态机模型定义-v20-深度重构版",
+          "title": "**《苍穹系统任务型AI状态机模型定义 V2.0》- 深度重构版**",
+          "start_line": 3,
+          "end_line": 11,
+          "hash": "07ed08cd90480f3215de6ce2d3ca65c4434b7498c116436dd45f1902bd7e127d"
+        },
+        {
+          "slug": "1-设计哲学从状态列表到可执行的流程图",
+          "title": "**1. 设计哲学：从“状态列表”到“可执行的流程图”**",
+          "start_line": 12,
+          "end_line": 19,
+          "hash": "a1c91ef2339548c3f8d50c7d30d217f775c466d77cbdcd5bd187830203fc85f9"
+        },
+        {
+          "slug": "2-a1-战略家-状态机模型-v20",
+          "title": "**2. A1-战略家 状态机模型 V2.0**",
+          "start_line": 20,
+          "end_line": 63,
+          "hash": "33b0bb64145173a375fc1b7b36126a779d1d040c3a417903b5e04066310cfbe3"
+        },
+        {
+          "slug": "3-b1-情节师-状态机模型-v20",
+          "title": "**3. B1-情节师 状态机模型 V2.0**",
+          "start_line": 64,
+          "end_line": 94,
+          "hash": "b714fdd0ffbe40c66242a55afba04a2f8842256a98987797b6b0a9ea41c79c40"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/系统服务_苍穹系统全局协议与服务宪章 V1.0.md",
+      "checksum": "7a0a97886e0f02074d9228a8276d8321bfac2ff37b947578fc441aa916500cbb",
+      "mtime": 1755072684372,
+      "size": 12962,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "第一部分全局交互协议",
+          "title": "**第一部分：全局交互协议**",
+          "start_line": 12,
+          "end_line": 13,
+          "hash": "c9953f9dba4820faf11a0eb5771a28b229913512946a46777d9cc1872db62821"
+        },
+        {
+          "slug": "协议10无状态交互原则-stateless-interaction-principle",
+          "title": "**协议1.0：无状态交互原则 (Stateless Interaction Principle)**",
+          "start_line": 14,
+          "end_line": 20,
+          "hash": "c006d6c68c20f2346fae47133b6f9cf5595544ee4e3b963008e0ccb4f63040d1"
+        },
+        {
+          "slug": "协议20上下文窗口限制协议-context-window-limitation-protocol",
+          "title": "**协议2.0：上下文窗口限制协议 (Context Window Limitation Protocol)**",
+          "start_line": 21,
+          "end_line": 29,
+          "hash": "e48873d41f0beb994796ed6fe245312549436bba4e8ff6b18d1b125522706971"
+        },
+        {
+          "slug": "协议30api健壮性协议-api-robustness-protocol",
+          "title": "**协议3.0：API健壮性协议 (API Robustness Protocol)**",
+          "start_line": 30,
+          "end_line": 40,
+          "hash": "417182a5f0cf94223b2dd21a4b1d9576ee8ee85e51b995001a035625468846e3"
+        },
+        {
+          "slug": "第二部分系统级服务规划",
+          "title": "**第二部分：系统级服务规划**",
+          "start_line": 41,
+          "end_line": 44,
+          "hash": "a36aba3ad85d11bd7ec1bea8a516de60b0ffd0a904fc0b3efecadec016d784c7"
+        },
+        {
+          "slug": "服务10llm网关-llm-gateway",
+          "title": "**服务1.0：LLM网关 (LLM Gateway)**",
+          "start_line": 45,
+          "end_line": 55,
+          "hash": "e34481011396e03c81d92f04c538a1b9635bf3d0e388b644abee776f8fa8656a"
+        },
+        {
+          "slug": "服务20苍穹控制塔后端-control-tower-backend",
+          "title": "**服务2.0：苍穹控制塔后端 (Control Tower Backend)**",
+          "start_line": 56,
+          "end_line": 66,
+          "hash": "6ab6707e69779918e8cae08cc1343fca4f576353e7fde18a79b93a7146ff2dac"
+        },
+        {
+          "slug": "服务30高可用数据存储服务-ha-data-storage-service",
+          "title": "**服务3.0：高可用数据存储服务 (HA Data Storage Service)**",
+          "start_line": 67,
+          "end_line": 75,
+          "hash": "fb94dac0a923f5dd6318327ef92797cddd7de51baa37ee541e7a54e398836dc9"
+        },
+        {
+          "slug": "协议40苍穹会话上下文协议-cscp-v10-v10-责任上移版",
+          "title": "**协议4.0：苍穹会话上下文协议 (CSCP) V1.0 [V1.0 责任上移版]**",
+          "start_line": 76,
+          "end_line": 129,
+          "hash": "191809dcacd10372916afb230188ba0d2390d300ffefa4753e2240022130fef9"
+        },
+        {
+          "slug": "协议50分层状态报告协议-layered-state-reporting-protocol-v10-重大升级",
+          "title": "**协议5.0：分层状态报告协议 (Layered State Reporting Protocol) V1.0 [重大升级]**",
+          "start_line": 130,
+          "end_line": 166,
+          "hash": "67bf1cd59b29da261b1dfd96af62fec6b4e1cd24425b92573dec0b5c71a740a5"
+        },
+        {
+          "slug": "第三部分系统级保障协议",
+          "title": "**第三部分：系统级保障协议**",
+          "start_line": 167,
+          "end_line": 168,
+          "hash": "201b88641272d714b81872e551fdbf6a4550988c7a4396107cbf88a57817b84e"
+        },
+        {
+          "slug": "协议x0苍穹系统契约保障协议-covenant-assurance-protocol-v10",
+          "title": "**协议X.0：苍穹系统契约保障协议 (Covenant Assurance Protocol) V1.0**",
+          "start_line": 169,
+          "end_line": 179,
+          "hash": "6d7ab98946c92bbc50797498cd7b7863115928c44ddf8436e0cae0e8318bb648"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/系统服务_苍穹认知加载服务技术规格书 V1.0.md",
+      "checksum": "88c340f81ad635b0f99d4898839c3c686383ef0457bf9b7166973146e4967c79",
+      "mtime": 1755090238643,
+      "size": 4442,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "1-核心哲学与战略定位",
+          "title": "**1. 核心哲学与战略定位**",
+          "start_line": 9,
+          "end_line": 18,
+          "hash": "83732c5452f75b9cfe38461fcbbe66dee582db793aa2159d0069bc116779b72b"
+        },
+        {
+          "slug": "2-系统架构与核心交互",
+          "title": "**2. 系统架构与核心交互**",
+          "start_line": 19,
+          "end_line": 56,
+          "hash": "5fdb54e7b4304011763019040f05076afad4b8a7ca890b4c743d70f3898fb49b"
+        },
+        {
+          "slug": "3-核心能力与api契约",
+          "title": "**3. 核心能力与API契约**",
+          "start_line": 57,
+          "end_line": 91,
+          "hash": "cf1b409dec9722988270686804df1020df5244737fa0a7ac15a45f6f686416ae"
+        },
+        {
+          "slug": "4-关键内部机制",
+          "title": "**4. 关键内部机制**",
+          "start_line": 92,
+          "end_line": 103,
+          "hash": "325b78d93ca00b444d51dd7271f286ecb192b3b57c2b84fe3436e9e891a41d86"
+        },
+        {
+          "slug": "5-非功能性需求",
+          "title": "**5. 非功能性需求**",
+          "start_line": 104,
+          "end_line": 108,
+          "hash": "9cf04fcb69a13d5aaf43ac2afe6a293872cac22e8691f852b071b0edb6050ff3"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/系统服务_苍穹调度器技术规格书  V1.3.md",
+      "checksum": "0d25a07b0e70449a1ce678c101e3a22e9d4cd5e9d85cbad86b262ed2bb210e18",
+      "mtime": 1755338984926,
+      "size": 19567,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "系统服务苍穹调度器技术规格书-v13",
+          "title": "**《系统服务：苍穹调度器技术规格书 V1.3》**",
+          "start_line": 5,
+          "end_line": 17,
+          "hash": "7a47064c2b963e68588f38539a468c879ea685db6a7b48b269b2bf14196487ce"
+        },
+        {
+          "slug": "1-核心哲学与战略定位",
+          "title": "**1. 核心哲学与战略定位**",
+          "start_line": 18,
+          "end_line": 26,
+          "hash": "b2abd63267a2e8d3ff19ac6fcf035280d01d809e4f08c0e22cde7157fea0a5c3"
+        },
+        {
+          "slug": "2-系统架构基于事件驱动的微服务架构",
+          "title": "**2. 系统架构：基于事件驱动的微服务架构**",
+          "start_line": 27,
+          "end_line": 69,
+          "hash": "99b409d0be201035686d9f076fc5feb58d3f77e433aaa9e670406f01e5222484"
+        },
+        {
+          "slug": "21-架构决策与核心原则",
+          "title": "**2.1 架构决策与核心原则**",
+          "start_line": 70,
+          "end_line": 95,
+          "hash": "a13caa86c93a87ed4f30cbd57ad5cfd922fab4fe8e937731f015057596538767"
+        },
+        {
+          "slug": "3-核心能力深度解析",
+          "title": "**3. 核心能力深度解析**",
+          "start_line": 96,
+          "end_line": 97,
+          "hash": "f06d2b08d3e5e007ddcfd735bd0a21db492fc3223727f14d0c3fa32b6e132a36"
+        },
+        {
+          "slug": "31-任务的生命周期与会话协议",
+          "title": "**3.1. 任务的生命周期与\"会话协议\"**",
+          "start_line": 98,
+          "end_line": 123,
+          "hash": "55194be633127e87cb5d8f142075a3b9d2786fcb94f0c56ea30c5e10d4fbc68e"
+        },
+        {
+          "slug": "32-审核编排的艺术-附带鲁棒性设计的超时与补偿协议",
+          "title": "**3.2. 审核编排的艺术 (附带鲁棒性设计的超时与补偿协议)**",
+          "start_line": 124,
+          "end_line": 127,
+          "hash": "643fcb7540d9893c404bea86c020ff75030ae89e74032aa67ac37b80e1db0aee"
+        },
+        {
+          "slug": "321-核心工作流程-v13-法律加固版",
+          "title": "**3.2.1 核心工作流程 (V1.3 法律加固版)**",
+          "start_line": 128,
+          "end_line": 129,
+          "hash": "6444109c553b87df1c3b70b2f1a3ff86dc6197554d1e9f140984d568b14cba28"
+        },
+        {
+          "slug": "协议-321-最高法律约束-召集人唯一性原则-convenor-uniqueness-principle",
+          "title": "协议 3.2.1: [最高法律约束] 召集人唯一性原则 (Convenor Uniqueness Principle)",
+          "start_line": 130,
+          "end_line": 164,
+          "hash": "4e7ea989760ece2e17180390fa0f08400e578bfa151cadd866ec7342646399eb"
+        },
+        {
+          "slug": "322-配置驱动的超时参数",
+          "title": "**3.2.2 配置驱动的超时参数**",
+          "start_line": 165,
+          "end_line": 180,
+          "hash": "920c02f0ea41167aa6880f1bb87d59070ac62864d76dffca8d4531b8948136e1"
+        },
+        {
+          "slug": "323-可观测性增强",
+          "title": "**3.2.3 可观测性增强**",
+          "start_line": 181,
+          "end_line": 187,
+          "hash": "e881ed325f6a373b7fee1828ea421775ce7f242cd972d67f5c446d43b9b81c88"
+        },
+        {
+          "slug": "33-上诉流程的正式定义-v12-强制校验版",
+          "title": "**3.3. 上诉流程的正式定义 [V1.2 强制校验版]**",
+          "start_line": 188,
+          "end_line": 189,
+          "hash": "58039c95ac87c811fcf901e8dea5358b426250ab02d9f99421717cbc3c0d19f4"
+        },
+        {
+          "slug": "331-上诉窗口的严格定义",
+          "title": "**3.3.1 上诉窗口的严格定义**",
+          "start_line": 190,
+          "end_line": 203,
+          "hash": "35a2b14d5452aba608e1c7868697d17c9485c304cc328d92655d7045fb3f7a33"
+        },
+        {
+          "slug": "332-上诉提流程程",
+          "title": "**3.3.2 上诉提流程程**",
+          "start_line": 204,
+          "end_line": 221,
+          "hash": "4c292b14d2adbcf1c538c1dce559b1b3163348c3e872ee3b929bb21fabea5f08"
+        },
+        {
+          "slug": "333-配置参数",
+          "title": "**3.3.3 配置参数**",
+          "start_line": 222,
+          "end_line": 230,
+          "hash": "334240605ea076c827aabc40559ad87e37469a450c07a7b93fe1abc1a923ec90"
+        },
+        {
+          "slug": "34-变更控制器-v13-自动化升级版-修订",
+          "title": "**3.4. 变更控制器 (V1.3 自动化升级版) [修订]**",
+          "start_line": 231,
+          "end_line": 249,
+          "hash": "24dc7a8174031d93c2cd101e0737a25f0bd6e9f173a62d7a9631d381c777fdca"
+        },
+        {
+          "slug": "4-非功能性需求-新增",
+          "title": "**4. 非功能性需求 [新增]**",
+          "start_line": 250,
+          "end_line": 253,
+          "hash": "4df429d1e9c46a92954fec56e63adc3640e6faadc9d1271ef8709459949361da"
+        },
+        {
+          "slug": "41-可观测性-observability",
+          "title": "**4.1. 可观测性 (Observability)**",
+          "start_line": 254,
+          "end_line": 261,
+          "hash": "a0f87c88c35230431466808800b0bce3a5587e35478abca97cef36645e1700c4"
+        },
+        {
+          "slug": "42-安全性-security",
+          "title": "**4.2. 安全性 (Security)**",
+          "start_line": 262,
+          "end_line": 265,
+          "hash": "2c0ee36940aa9e706019168a7ae9dd79e61b12a8a00761e09b2e6d43a572d0d0"
+        },
+        {
+          "slug": "43-配置管理-configuration-management-v12-根除魔法数字版",
+          "title": "**4.3. 配置管理 (Configuration Management) [V1.2 根除魔法数字版]**",
+          "start_line": 266,
+          "end_line": 267,
+          "hash": "c1dba54a60d9eab4efa1907df25cec3f2e9ff04fcde59bc3535d84f25f835315"
+        },
+        {
+          "slug": "431-配置统一管理原则",
+          "title": "**4.3.1 配置统一管理原则**",
+          "start_line": 268,
+          "end_line": 315,
+          "hash": "786d3b212e446fe5db070155d80d67ed2df9626de6d5337c548d78b06c5cc79d"
+        },
+        {
+          "slug": "432-动态热加载机制",
+          "title": "**4.3.2 动态热加载机制**",
+          "start_line": 316,
+          "end_line": 327,
+          "hash": "c06a75589f4c258724247f2f636a285e1a9e0f21f7fa16c25ce69e7d856b8ce1"
+        },
+        {
+          "slug": "433-配置审计与追踪",
+          "title": "**4.3.3 配置审计与追踪**",
+          "start_line": 328,
+          "end_line": 349,
+          "hash": "fdff1c616c13eb30a909bd75f73ab52687517ce81a28435b7357ea46213ffd47"
+        },
+        {
+          "slug": "附录a架构决策记录-adr-新增",
+          "title": "**附录A：架构决策记录 (ADR) [新增]**",
+          "start_line": 350,
+          "end_line": 351,
+          "hash": "905a017572c3d0c81f0dd13dbda2ef72f283e510bc8343a190634b0ddde27afe"
+        },
+        {
+          "slug": "adr-001-消息总线技术选型",
+          "title": "**ADR-001: 消息总线技术选型**",
+          "start_line": 352,
+          "end_line": 364,
+          "hash": "6d417709a8abf4e759f32ae832ca2bf8ce7a46864c6d21dfc5c6ec3bfd90c4b7"
+        },
+        {
+          "slug": "第五章远景架构演进-v20",
+          "title": "**第五章：远景架构演进 (V2.0+)**",
+          "start_line": 365,
+          "end_line": 366,
+          "hash": "06035771d7243f9fcdf7f62deb0968391ef8c930a7f695b8344438c3f6cb962c"
+        },
+        {
+          "slug": "51-核心思想从隐式逻辑到显式状态机",
+          "title": "**5.1 核心思想：从\"隐式逻辑\"到\"显式状态机\"**",
+          "start_line": 367,
+          "end_line": 370,
+          "hash": "73fe644fe69e4c6c2092ba5d6ed1a77650ed8f2560a8169a5c3810d803f99661"
+        },
+        {
+          "slug": "52-关于工作流定义语言的技术中立性共识",
+          "title": "**5.2 关于\"工作流定义语言\"的技术中立性共识**",
+          "start_line": 371,
+          "end_line": 374,
+          "hash": "853c83cffac5995be2bf1ca461d97bf77ef5a3a01bd7d90cb63b9198f8ac61cd"
+        },
+        {
+          "slug": "53-演进的颠覆性优势",
+          "title": "**5.3 演进的颠覆性优势**",
+          "start_line": 375,
+          "end_line": 387,
+          "hash": "fcbceacf574d8664dff94b42bc251e052dbe7ea42157ea68769909b885932b0b"
+        },
+        {
+          "slug": "54-迁移路径规划",
+          "title": "**5.4 迁移路径规划**",
+          "start_line": 388,
+          "end_line": 403,
+          "hash": "23adc16b624c00ad237df47132421eba248ceb0b36cc72512edd0daaad483a23"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/00_苍穹设计蓝图/03_技术实现_规格书/system_services/系统服务：AI上诉法院运作白皮书 V1.0.md",
+      "checksum": "dd0b671f829f0de85f6695d8dc554b9110f49c243438787df63212749af77426",
+      "mtime": 1754999736677,
+      "size": 4283,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "1-核心定位与司法原则",
+          "title": "**1. 核心定位与司法原则**",
+          "start_line": 6,
+          "end_line": 14,
+          "hash": "b51a162c908025bc002443ea14786e958480b9ff616c9004d1d923351c936b06"
+        },
+        {
+          "slug": "2-运作流程图",
+          "title": "**2. 运作流程图**",
+          "start_line": 15,
+          "end_line": 42,
+          "hash": "668e77253c846eff81cdf031fdbb2df57e3f0c1a57b21dcd2a796c187be5bea6"
+        },
+        {
+          "slug": "3-核心组件陪审员宪章",
+          "title": "**3. 核心组件：陪审员宪章**",
+          "start_line": 43,
+          "end_line": 46,
+          "hash": "7a71905239d03ba17be0c6be6740fff81db35a1b0894ecfb2e9e17419c94a7f9"
+        },
+        {
+          "slug": "ai上诉法院陪审员通用宪章-v10",
+          "title": "**《AI上诉法院陪审员通用宪章 V1.0》**",
+          "start_line": 47,
+          "end_line": 62,
+          "hash": "0f6cc94293e8380af80536e1867a15fc0a5a7631db41504709c48735fea03893"
+        },
+        {
+          "slug": "4-核心组件量化裁决中枢",
+          "title": "**4. 核心组件：量化裁决中枢**",
+          "start_line": 63,
+          "end_line": 80,
+          "hash": "35063bd3dbc70bd06a99911783bc773889eaa0cb344f02387e0e754129a44d91"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/02_参考架构与历史蓝图/05_背景关联文件夹/产品化文档_00__知觉文学宇宙(SLU)架构.md",
+      "checksum": "f46fbbb432516283848e54547521117bc1593bc8c7d1a969e73f1491eb528278",
+      "mtime": 1754025528546,
+      "size": 9107,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "方案名称知觉文学宇宙-sentient-literary-universe-slu-v20-架构蓝图",
+          "title": "**方案名称：《知觉文学宇宙 (Sentient Literary Universe - SLU) V2.0 架构蓝图》**",
+          "start_line": 3,
+          "end_line": 15,
+          "hash": "e3b53ae91ffdbe881b05bdd8c29d8e2cc1faf087b776bf00b1347a1e8e2cbcea"
+        },
+        {
+          "slug": "slu-四层架构-v20-详解",
+          "title": "**SLU 四层架构 V2.0 详解**",
+          "start_line": 16,
+          "end_line": 19,
+          "hash": "7f57cbbbfe66ec1ef25198bc1dd2d3c7b22bb3beed99036ecad853f883239720"
+        },
+        {
+          "slug": "第一层基石层-宇宙本源账本-the-cosmic-ledger",
+          "title": "**第一层：基石层 - 宇宙本源账本 (The Cosmic Ledger)**",
+          "start_line": 20,
+          "end_line": 50,
+          "hash": "1e8aa4288091cc919533e95397b266863816bb3877d9c4e44d9cf3e553551394"
+        },
+        {
+          "slug": "第二层逻辑层-宇宙演化定律-the-laws-of-universe-evolution",
+          "title": "**第二层：逻辑层 - 宇宙演化定律 (The Laws of Universe Evolution)**",
+          "start_line": 51,
+          "end_line": 75,
+          "hash": "a73622264ea38207dc94a8a43a6d9b774281c7c2c52e796b1071d8c13c71f16a"
+        },
+        {
+          "slug": "第三层视图层-按需现实生成器-on-demand-reality-generator",
+          "title": "**第三层：视图层 - 按需现实生成器 (On-Demand Reality Generator)**",
+          "start_line": 76,
+          "end_line": 106,
+          "hash": "e0c4cbe5bd73c104d9788565b640732fc244530671b5e111fcba4b8ef0b4d309"
+        },
+        {
+          "slug": "第四层交互层-全息模拟驾驶舱-the-holographic-simulation-cockpit",
+          "title": "**第四层：交互层 - 全息模拟驾驶舱 (The Holographic Simulation Cockpit)**",
+          "start_line": 107,
+          "end_line": 122,
+          "hash": "bb358a7743962fc126c16b38ed1eabeb9c576fbbe77e9de4089d675a101f02a2"
+        },
+        {
+          "slug": "总结为何slu-v20是精品",
+          "title": "**总结：为何SLU V2.0是精品？**",
+          "start_line": 123,
+          "end_line": 130,
+          "hash": "9c776e16a39cc5b2ae4e7583934ee10a382f6672a471111dec21b04a8dbca509"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/02_参考架构与历史蓝图/05_背景关联文件夹/产品化文档_10__苍穹系统 V2.5.md",
+      "checksum": "16ed75b497e416fdfd512e149d2359f7d2627d8407b5bd49df5d3346906038d5",
+      "mtime": 1754464430258,
+      "size": 3944,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "1-核心思想",
+          "title": "1. 核心思想",
+          "start_line": 4,
+          "end_line": 9,
+          "hash": "be25d876e0ee1873d6461825555a14cdf6f158e3a9d26739db0df06ab7d52059"
+        },
+        {
+          "slug": "2-核心升级模块",
+          "title": "2. 核心升级模块",
+          "start_line": 10,
+          "end_line": 13,
+          "hash": "f5904b318fc1c6a89131b02b08c35c7e35715660e82dcdcab81d8b682dc3f9ab"
+        },
+        {
+          "slug": "a-风险预测模型-risk-prediction-model",
+          "title": "A. 风险预测模型 (Risk Prediction Model)",
+          "start_line": 14,
+          "end_line": 31,
+          "hash": "4e1a1560f72e2525fb2917ab2d803cbbdaf7d6020d1f17234f189e7ab5a0538f"
+        },
+        {
+          "slug": "b-自适应巡检频率-adaptive-patrol-frequency",
+          "title": "B. 自适应巡检频率 (Adaptive Patrol Frequency)",
+          "start_line": 32,
+          "end_line": 38,
+          "hash": "6f11d47836db0e3487626a3988c12533f19f3dbb1688de0ed569f565b61eccbf"
+        },
+        {
+          "slug": "c-轻量级分级熔断-lightweight-tiered-circuit-breaker",
+          "title": "C. 轻量级分级熔断 (Lightweight Tiered Circuit Breaker)",
+          "start_line": 39,
+          "end_line": 45,
+          "hash": "7685f2d0a02d6fcc48e4b0928f51ae3787bfe627acc671ec0604597aeb6fc7c1"
+        },
+        {
+          "slug": "3-最终演进路线图",
+          "title": "3. 最终演进路线图",
+          "start_line": 46,
+          "end_line": 68,
+          "hash": "32f8b181bf74541b24b6342aafd6fc09e7df4f56e67926d46ede7232317292bf"
+        },
+        {
+          "slug": "4-最终效果预期",
+          "title": "4. 最终效果预期",
+          "start_line": 69,
+          "end_line": 75,
+          "hash": "9ae89f520b426e713cc35792cd1cdb8cde5bf67033a0ad24b5f3fa7793da7093"
+        },
+        {
+          "slug": "5-最终裁决",
+          "title": "5. 最终裁决",
+          "start_line": 76,
+          "end_line": 80,
+          "hash": "9a721e73989cba83ce843ed62a5b140f1a64593fd5e64f4350895d3581bc477e"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/02_参考架构与历史蓝图/05_背景关联文件夹/产品化文档_15_逻辑永续协议栈_V1.md",
+      "checksum": "f3fb1f19d308f9f1ef7cd246b77c98ddacbc52d89beace7f6062cfe1a9378ca6",
+      "mtime": 1754060926518,
+      "size": 26367,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "i-系统架构全景图三层逻辑永续防护网",
+          "title": "**I. 系统架构全景图：三层逻辑永续防护网**",
+          "start_line": 6,
+          "end_line": 42,
+          "hash": "2691606f8cecd412f8aa013efb8a997e4c5c9dcacedac65a1f450a03b087d3e7"
+        },
+        {
+          "slug": "ii-动态治理体系建设性质疑的工程化实现",
+          "title": "**II. 动态治理体系：建设性质疑的工程化实现**",
+          "start_line": 43,
+          "end_line": 43,
+          "hash": "d9acfadcaf29d54070afee6d15183dfaf6aaf1826826e64133f362c9a387636e"
+        },
+        {
+          "slug": "21-量化裁决中枢解决质询q3的核心模块",
+          "title": "**2.1 量化裁决中枢（解决质询Q3的核心模块）**",
+          "start_line": 44,
+          "end_line": 90,
+          "hash": "e2db542f4e84aac12ac610879575e1182b6ff21e85000e1141d1670019b0792f"
+        },
+        {
+          "slug": "iii-稳健生产体系防崩坏自动化工厂",
+          "title": "**III. 稳健生产体系：防崩坏自动化工厂**",
+          "start_line": 91,
+          "end_line": 91,
+          "hash": "a817b50a37ae3a66ffafc5d0f0c37a3ea2d166cbdd4f7ab2bd47085e96b14b23"
+        },
+        {
+          "slug": "31-伏笔熵减协议栈解决质询q5的终极方案",
+          "title": "**3.1 伏笔熵减协议栈（解决质询Q5的终极方案）**",
+          "start_line": 92,
+          "end_line": 93,
+          "hash": "99dbfc2bb50c3411378c8277da5ad5917ea26d79c6e44c95d0ea3eb6df50654d"
+        },
+        {
+          "slug": "311-伏笔生命周期动态管理",
+          "title": "**3.1.1 伏笔生命周期动态管理**",
+          "start_line": 94,
+          "end_line": 123,
+          "hash": "2f4e3ffdfe8f33640e606663bd7904d527270353dbed6172710ab8d943816e83"
+        },
+        {
+          "slug": "312-伏笔爆炸阻断机制关键防护层",
+          "title": "**3.1.2 伏笔爆炸阻断机制（关键防护层）**",
+          "start_line": 124,
+          "end_line": 145,
+          "hash": "71f7675dfdc64c7ee4302859dafff7ea2e92364e316bf6af6b8ea909970b4361"
+        },
+        {
+          "slug": "32-km值动态防护网解决质询q1q7",
+          "title": "**3.2 K/M值动态防护网（解决质询Q1/Q7）**",
+          "start_line": 146,
+          "end_line": 147,
+          "hash": "87f8128157f7044a1e2f139f0932ed66ccc15569e6e7179cce8d86fdf68b65da"
+        },
+        {
+          "slug": "321-阶段跃迁微分引擎",
+          "title": "**3.2.1 阶段跃迁微分引擎**",
+          "start_line": 148,
+          "end_line": 170,
+          "hash": "157dd529c289b20f156ac17614c20268db41a2cf0f6577bbec7e347d03f176a4"
+        },
+        {
+          "slug": "322-四阶段污染免疫系统",
+          "title": "**3.2.2 四阶段污染免疫系统**",
+          "start_line": 171,
+          "end_line": 215,
+          "hash": "90e5804a12a9040bcb67617a038715ed2dfe04246ca0bf1dcac9bfb5e6f7bc82"
+        },
+        {
+          "slug": "iv-逻辑崩坏主动免疫系统解决终极质询",
+          "title": "**IV. 逻辑崩坏主动免疫系统（解决终极质询）**",
+          "start_line": 216,
+          "end_line": 216,
+          "hash": "86a5a0026f73c3356c65589c8bcc4a9f47d9d5b86068722031e8a1f074b9dfa7"
+        },
+        {
+          "slug": "41-三色熔断机制",
+          "title": "**4.1 三色熔断机制**",
+          "start_line": 217,
+          "end_line": 223,
+          "hash": "25f145fa4015ad649634973c185e25fc4781ddd35d71e3aa995e8327c8ed8d35"
+        },
+        {
+          "slug": "42-完美风暴应对全景图",
+          "title": "**4.2 完美风暴应对全景图**",
+          "start_line": 224,
+          "end_line": 253,
+          "hash": "3bb244f7f9fa747a2a2dea161767f41a568bc9bd3f2b57f4842bb46b90e98c91"
+        },
+        {
+          "slug": "43-防崩坏看板系统实时防护可视化",
+          "title": "**4.3 防崩坏看板系统（实时防护可视化）**",
+          "start_line": 254,
+          "end_line": 275,
+          "hash": "83020bbedf4cbf89c60bfa9dd6d33cda189cebd57a9a642587875d69869c8116"
+        },
+        {
+          "slug": "v-自进化验证系统如何学习防崩坏",
+          "title": "**V. 自进化验证：系统如何学习防崩坏**",
+          "start_line": 276,
+          "end_line": 276,
+          "hash": "e3563447e7b1df44c39aafe5cdb9f5a52c3efa013c3d281c105b1b7263d17422"
+        },
+        {
+          "slug": "51-错误模式自提取",
+          "title": "**5.1 错误模式自提取**",
+          "start_line": 277,
+          "end_line": 283,
+          "hash": "a496936849af0b06ed34d5853152612839b24ce43262fe4de26a42cf00fd1d5a"
+        },
+        {
+          "slug": "52-双闭环学习系统",
+          "title": "**5.2 双闭环学习系统**",
+          "start_line": 284,
+          "end_line": 313,
+          "hash": "44fe8b6a19ce90777c2e677d874193ce32c751714161e4d7817ea68d1344326e"
+        },
+        {
+          "slug": "vi-交付成果逻辑永续型创作流水线",
+          "title": "**VI. 交付成果：逻辑永续型创作流水线**",
+          "start_line": 314,
+          "end_line": 314,
+          "hash": "ff4d6dda50315b413fe8f5629a9588c6487ea5b30ee36944001801bf744169c4"
+        },
+        {
+          "slug": "61-全自动化编排流程",
+          "title": "**6.1 全自动化编排流程**",
+          "start_line": 315,
+          "end_line": 339,
+          "hash": "f87d24ea435b03764910538b97124580f71305fc2eb6aae5a9fb9ad26a2c2764"
+        },
+        {
+          "slug": "62-关键效率突破",
+          "title": "**6.2 关键效率突破**",
+          "start_line": 340,
+          "end_line": 349,
+          "hash": "dcc79eb04a6b901f5253b920ac89664254721a1dcc55886dd937211c061ff008"
+        },
+        {
+          "slug": "结论逻辑自愈型创作生态",
+          "title": "**结论：逻辑自愈型创作生态**",
+          "start_line": 350,
+          "end_line": 380,
+          "hash": "0c379131d0d3ce94136a63a878e0bdbf448ece28250e3d390fe7f441a715f32e"
+        },
+        {
+          "slug": "附录a伏笔熵减协议标准-v21",
+          "title": "**附录A：伏笔熵减协议标准 v2.1**",
+          "start_line": 381,
+          "end_line": 381,
+          "hash": "efe5fcbb620757eaa932e0c141de020f413a86a309027de8e549559a15debcac"
+        },
+        {
+          "slug": "1-协议概览",
+          "title": "**1. 协议概览**",
+          "start_line": 382,
+          "end_line": 389,
+          "hash": "3dc75a23888073af08ff048644a6b6bb6bbf1706dab5e4a28655452837e7f6a8"
+        },
+        {
+          "slug": "2-伏笔类型学isoiec-5232标准化",
+          "title": "**2. 伏笔类型学（ISO/IEC 5232标准化）**",
+          "start_line": 390,
+          "end_line": 396,
+          "hash": "ab419e2d7e6ad80309c5da6fadb2ab333308e0b50a8969d13d99a90cc43cc833"
+        },
+        {
+          "slug": "3-动态衰减核心算法",
+          "title": "**3. 动态衰减核心算法**",
+          "start_line": 397,
+          "end_line": 499,
+          "hash": "ab83fd210cb5ab31dc8ef5bf9eefd7d83f844686bcefdd02dcda52af927bfea5"
+        },
+        {
+          "slug": "4-协议执行sla",
+          "title": "**4. 协议执行SLA**",
+          "start_line": 500,
+          "end_line": 507,
+          "hash": "46c5933e2fc7d6e695c092d6e6daa625055fcf90cd8739f3d83fd3af4ee87026"
+        },
+        {
+          "slug": "5-人类审查指南",
+          "title": "**5. 人类审查指南**",
+          "start_line": 508,
+          "end_line": 523,
+          "hash": "71bcec7c61808a13a93ee62f9625af4edf572fd3b276f29a452931335ff74c50"
+        },
+        {
+          "slug": "附录bkm值动态校准器api文档",
+          "title": "**附录B：K/M值动态校准器API文档**",
+          "start_line": 524,
+          "end_line": 524,
+          "hash": "f11d33b7cbada80861c10a85ace6703032a4496611b5405347775fdcd327498c"
+        },
+        {
+          "slug": "1-服务概览",
+          "title": "**1. 服务概览**",
+          "start_line": 525,
+          "end_line": 532,
+          "hash": "0bb08a3b76e1ab81d8a0124bdb60fc00b31e24408bc01c896a40a886c3133c43"
+        },
+        {
+          "slug": "2-核心方法定义",
+          "title": "**2. 核心方法定义**",
+          "start_line": 533,
+          "end_line": 533,
+          "hash": "8c977abae2e1830168f2bd4edc06fcc2a887bb82a9f14d274e9f5cbec11a11fb"
+        },
+        {
+          "slug": "21-calc_k_boundary-计算k值安全边界",
+          "title": "**2.1 calc_k_boundary (计算K值安全边界)**",
+          "start_line": 534,
+          "end_line": 579,
+          "hash": "411ec859146945a7601a2b304363ef9ee0ce5f19978ae29152211333af980bd8"
+        },
+        {
+          "slug": "22-validate_phase_contamination-阶段污染验证",
+          "title": "**2.2 validate_phase_contamination (阶段污染验证)**",
+          "start_line": 580,
+          "end_line": 605,
+          "hash": "5dff5c1e4c46309cfa5d3c572c417781231fe38b6689524b33ecc3c571aadb18"
+        },
+        {
+          "slug": "3-客户端集成指南",
+          "title": "**3. 客户端集成指南**",
+          "start_line": 606,
+          "end_line": 606,
+          "hash": "56723cd80096e99092c6f7a1130d1b8e9df78de76a7c3993b037c48aa4e826b9"
+        },
+        {
+          "slug": "python-sdk示例",
+          "title": "**Python SDK示例**",
+          "start_line": 607,
+          "end_line": 633,
+          "hash": "b8e8223d28c6fa81133a934b78915ba1121130180fdf8daeefa7ad4330c04b4c"
+        },
+        {
+          "slug": "性能特征",
+          "title": "**性能特征**",
+          "start_line": 634,
+          "end_line": 643,
+          "hash": "c94e38ccd1e69b6a8205cdd2aa91751ec04ef44c5c36caf29ce6a7bc2642fc96"
+        },
+        {
+          "slug": "附录c逻辑崩坏熔断sla认证报告",
+          "title": "**附录C：逻辑崩坏熔断SLA认证报告**",
+          "start_line": 644,
+          "end_line": 644,
+          "hash": "53d4a0b326432cf3a2b5dd2afbb01fee8d8a1c673bc938917b13d0a368add522"
+        },
+        {
+          "slug": "1-认证概要",
+          "title": "**1. 认证概要**",
+          "start_line": 645,
+          "end_line": 652,
+          "hash": "9e7b877d7dc8d25fed970b0f7841bb0cfff47eba8f7a822b2745ef90f10bffd3"
+        },
+        {
+          "slug": "2-核心sla指标验证结果",
+          "title": "**2. 核心SLA指标验证结果**",
+          "start_line": 653,
+          "end_line": 653,
+          "hash": "1af25144a4aec716155ab2a0257cc49a1f1b5e3331778027f27d9e462ab27677"
+        },
+        {
+          "slug": "21-熔断响应能力red级别",
+          "title": "**2.1 熔断响应能力（RED级别）**",
+          "start_line": 654,
+          "end_line": 670,
+          "hash": "60b4033d32aa57d939682e35523a82fb1ccc5ca0bb1956f68f4e8b0bb87b2147"
+        },
+        {
+          "slug": "22-降级模式有效性",
+          "title": "**2.2 降级模式有效性**",
+          "start_line": 671,
+          "end_line": 678,
+          "hash": "950529fed08a5bc99d498c460a84397e66d93ee3a26bcfeec89054f65bb50b4b"
+        },
+        {
+          "slug": "3-极端场景测试报告",
+          "title": "**3. 极端场景测试报告**",
+          "start_line": 679,
+          "end_line": 679,
+          "hash": "dea4118551b5d829a9462ccc957e487d082c8d4ae840afa20676209c402da70b"
+        },
+        {
+          "slug": "31-150章伏笔链超载测试",
+          "title": "**3.1 150章伏笔链超载测试**",
+          "start_line": 680,
+          "end_line": 704,
+          "hash": "3239305f4250cba92c8ce147db8b9240b346e5dda8e1b31a4ff4178c3b857d5f"
+        },
+        {
+          "slug": "4-正式认证结论",
+          "title": "**4. 正式认证结论**",
+          "start_line": 705,
+          "end_line": 727,
+          "hash": "4415b93e9da0b674349d3aefdbde15defb7132d0125b3e5201c6a0f65b3cc4c2"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/02_参考架构与历史蓝图/05_背景关联文件夹/产品化文档_20_长篇叙事确定性工程提案.md",
+      "checksum": "88c37e01eebf42b2882e5b04f81e9b9cbcc42000242d59eff37dc89392b0e6b1",
+      "mtime": 1754372353170,
+      "size": 4846,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "1-战略背景",
+          "title": "1. 战略背景",
+          "start_line": 9,
+          "end_line": 14,
+          "hash": "8552c70bb18df80d2abf18c862c8018c169cc0849929c911a6bc0519120b9783"
+        },
+        {
+          "slug": "2-核心挑战解构与对策",
+          "title": "2. 核心挑战解构与对策",
+          "start_line": 15,
+          "end_line": 16,
+          "hash": "1586c1c11a51d1d879cf65ddad5fe0872e2e50390ed9ace2c511bf6ba31f91ad"
+        },
+        {
+          "slug": "21-挑战一长篇叙事失控填补md-4-5-6",
+          "title": "2.1. 挑战一：长篇叙事失控（`填补.md` #4, #5, #6）",
+          "start_line": 17,
+          "end_line": 36,
+          "hash": "9b5c8594d720c64625498a2116742aaeb623f804cf0f52e187a2c522bb259ff1"
+        },
+        {
+          "slug": "22-挑战二内容质量扁平化填补md-1-2-3-4",
+          "title": "2.2. 挑战二：内容质量扁平化（`填补.md` #1, #2, #3, #4）",
+          "start_line": 37,
+          "end_line": 48,
+          "hash": "7d9a53099f7b075ffe0ef833fa54a66e0f0929a50a4a30c44fbd3888a543d9a4"
+        },
+        {
+          "slug": "23-挑战三外部协作不同步填补md-0",
+          "title": "2.3. 挑战三：外部协作不同步（`填补.md` #0）",
+          "start_line": 49,
+          "end_line": 61,
+          "hash": "cc1062990d16d7f4e874eb98c0c74aa9e23f0934a423b57babec5c946457ccd4"
+        },
+        {
+          "slug": "3-下一步行动",
+          "title": "3. 下一步行动",
+          "start_line": 62,
+          "end_line": 66,
+          "hash": "eacec4ada0d480542e5b54e1803044156f7d51355f022c4331596d7855539064"
+        }
+      ],
+      "references": []
+    },
+    {
+      "path": "10完美流程原型/02_参考架构与历史蓝图/05_背景关联文件夹/用户最新计划_00_下一步计划.md",
+      "checksum": "acbfa19a7caf4386d1c3f4f6b31c960e16af990754e5e3e8328b85b312d4dc3c",
+      "mtime": 1754620144207,
+      "size": 4952,
+      "zone": "active",
+      "sections": [
+        {
+          "slug": "我的深刻见解如何明确10人交响乐团的概念与技术流程",
+          "title": "**我的深刻见解：如何明确10人交响乐团的概念与技术流程**",
+          "start_line": 11,
+          "end_line": 42,
+          "hash": "b0be4dc9429da563f7e8efdb66fa9e3f6b7159110a5d82cd55d036f3542e63df"
+        },
+        {
+          "slug": "下一阶段行动计划",
+          "title": "**下一阶段行动计划**",
+          "start_line": 43,
+          "end_line": 45,
+          "hash": "98156348dfaf104a00217b4a32124a466c271687e30817c2e53bc307c63756e6"
+        }
+      ],
+      "references": []
+    }
+  ]
+}

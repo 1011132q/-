@@ -1,0 +1,68 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Microsoft Yahei", sans-serif; background: #0f172a; color: #e2e8f0; }
+.header { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; border-bottom: 1px solid #1f2937; background: #0b1220; position: sticky; top: 0; z-index: 10; }
+.header .title-group h1 { margin: 0; font-size: 20px; font-weight: 700; }
+.header .title-group .sub { color: #94a3b8; font-size: 12px; margin-top: 4px; }
+.btn { background: #3b82f6; border: none; color: #fff; padding: 8px 14px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.btn:hover { background: #2563eb; }
+.container { max-width: 1080px; margin: 24px auto; padding: 0 16px; }
+.card { background: #0b1220; border: 1px solid #1f2937; border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: 0 1px 0 rgba(255,255,255,0.04) inset; }
+.card h2 { margin: 0 0 12px 0; font-size: 16px; }
+.status .row { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; }
+.label { font-size: 12px; color: #94a3b8; }
+.value { font-size: 18px; font-weight: 700; color: #e5e7eb; margin-top: 4px; }
+.badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 999px; font-weight: 700; }
+.badge-neutral { background: #334155; color: #e2e8f0; }
+.badge-pass { background: #065f46; color: #d1fae5; }
+.badge-fail { background: #7f1d1d; color: #fee2e2; }
+.hint { color: #94a3b8; font-size: 12px; margin-top: 8px; }
+.grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; }
+.kv { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; }
+.kv span { color: #cbd5e1; font-size: 12px; }
+.kv strong { display: block; margin-top: 2px; font-size: 18px; }
+.details summary { cursor: pointer; }
+.details ul { margin: 8px 0 0 16px; color: #cbd5e1; }
+.links { list-style: none; padding-left: 0; margin: 0; }
+.links li { margin: 6px 0; }
+.links a { color: #93c5fd; text-decoration: none; }
+.links a:hover { color: #bfdbfe; text-decoration: underline; }
+.note { color: #94a3b8; background: #0a0f1a; padding: 8px; border-radius: 8px; overflow: auto; border: 1px solid #1f2937; }
+.footer { text-align: center; color: #94a3b8; padding: 16px; font-size: 12px; }
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+  .status .row { grid-template-columns: 1fr 1fr; }
+  .kv { grid-template-columns: 1fr; }
+}
+
+/* 新增：用户导向主状态样式 */
+.hero-status { background: linear-gradient(180deg, rgba(148,163,184,0.06), rgba(30,41,59,0.06)); border: 1px solid #1f2937; border-radius: 16px; padding: 20px; margin: 24px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.status-main { display: flex; align-items: center; gap: 16px; }
+.status-badge { font-size: 14px; font-weight: 800; border-radius: 999px; padding: 8px 14px; }
+.status-neutral { background: #334155; color: #e2e8f0; }
+.status-pass { background: #065f46; color: #d1fae5; }
+.status-fail { background: #7f1d1d; color: #fee2e2; }
+.status-message { display: grid; gap: 6px; }
+.status-message #statusMessage { font-size: 16px; font-weight: 700; }
+.timestamp { font-size: 12px; color: #94a3b8; }
+.refresh-btn { background: #3b82f6; border: none; color: #fff; padding: 8px 14px; border-radius: 8px; font-weight: 700; cursor: pointer; }
+.refresh-btn:hover { background: #2563eb; }
+
+.details-section .metrics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.metric { background: #0b1220; border: 1px solid #1f2937; padding: 12px; border-radius: 10px; }
+.metric-label { font-size: 12px; color: #94a3b8; }
+.metric-value { font-size: 18px; font-weight: 700; color: #e5e7eb; }
+.issues-summary h4 { margin: 0 0 8px 0; }
+.issues-summary ul { margin: 0; padding-left: 16px; color: #cbd5e1; }
+
+.tech-section .tech-links a { color: #93c5fd; margin-right: 12px; }
+.tech-section .tech-links a:hover { color: #bfdbfe; }
+
+/* 新增：失败详情列表样式 */
+.fail-details details { margin-top: 12px; }
+.fail-details summary { cursor: pointer; color: #e2e8f0; }
+.fail-details ul { margin: 8px 0 0 16px; padding-left: 16px; color: #cbd5e1; }
+.fail-details li { margin: 4px 0; line-height: 1.5; }
+
+@media (max-width: 768px) {
+  .details-section .metrics { grid-template-columns: 1fr; }
+}

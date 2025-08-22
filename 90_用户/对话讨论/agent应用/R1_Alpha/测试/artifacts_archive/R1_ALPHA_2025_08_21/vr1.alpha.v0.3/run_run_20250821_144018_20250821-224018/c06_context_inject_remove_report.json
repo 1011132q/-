@@ -1,0 +1,31 @@
+{
+  "suite_id": "R1_ALPHA_2025_08_21",
+  "run_id": "run_20250821_144018",
+  "case_id": "C06_CONTEXT_INJECT_REMOVE",
+  "timestamp": "2025-08-21T14:40:18Z",
+  "version": "r1.alpha.v0.3",
+  "result": "pass",
+  "metrics": {
+    "selected_note_count": 0,
+    "billable_tokens": 0,
+    "budget_status": "ok"
+  },
+  "limits": {
+    "warn_threshold": 65000,
+    "hard_limit": 70000,
+    "reserved_pct": 0.08
+  },
+  "artifacts": [
+    {
+      "type": "json",
+      "name": "dry_run_payload",
+      "path": "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\90_用户\\对话讨论\\agent应用\\R1_Alpha\\测试\\artifacts_latest\\dry_run_c06.json"
+    }
+  ],
+  "errors": [],
+  "tags": [
+    "context",
+    "budget",
+    "safety"
+  ]
+}

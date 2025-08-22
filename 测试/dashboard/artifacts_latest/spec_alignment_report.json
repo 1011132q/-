@@ -1,0 +1,63 @@
+{
+  "suite_id": "R1_ALPHA_2025_08_21",
+  "run_id": "run_20250821_144018",
+  "version": "r1.alpha.v0.3",
+  "timestamp": "2025-08-21T14:40:18Z",
+  "alignment_status": "ok",
+  "checks": [
+    {
+      "item": "C06.metrics.billable_tokens",
+      "expected": "number >= 0",
+      "actual": 0,
+      "status": true
+    },
+    {
+      "item": "C06.metrics.budget_status",
+      "expected": "ok|warn|hard",
+      "actual": "ok",
+      "status": true
+    },
+    {
+      "item": "C07.metrics.nodes/edges",
+      "expected": "nodes.delta:int, edges.delta:int",
+      "actual": {
+        "nodes": 0,
+        "edges": 0
+      },
+      "status": true
+    },
+    {
+      "item": "C08.shortcuts.completeness",
+      "expected": "missing_actions == 0, shortcut_count >= 9",
+      "actual": {
+        "missing": 0,
+        "shortcut_count": 9
+      },
+      "status": true
+    },
+    {
+      "item": "C09.error_code",
+      "expected": "FLUSH_DISABLED",
+      "actual": "FLUSH_DISABLED",
+      "status": true
+    }
+  ],
+  "tags_aggregate": {
+    "context": 1,
+    "budget": 1,
+    "safety": 2,
+    "ab_diff": 1,
+    "export": 1,
+    "graph_diff": 1,
+    "a11y": 1,
+    "shortcuts": 1,
+    "usability": 1,
+    "flush": 1,
+    "config": 1
+  },
+  "fail_reasons_aggregate": {},
+  "error_code_aliases": {
+    "TOKEN_OVER_HARD": "TOKEN_BUDGET_HARD",
+    "TOKEN_OVER_WARN": "TOKEN_BUDGET_WARN"
+  }
+}

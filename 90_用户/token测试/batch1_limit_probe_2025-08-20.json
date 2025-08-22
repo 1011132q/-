@@ -1,0 +1,81 @@
+﻿{
+    "BatchID":  "Batch-1",
+    "ThresholdTokensLow":  40000,
+    "CumulativeTokensLow":  34920,
+    "HeadroomLow":  5080,
+    "PercentUsage":  87.3,
+    "FileBreakdown":  [
+                          {
+                              "Filename":  "产品化文档_15_逻辑永续协议栈_V1.md",
+                              "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\02_参考架构与历史蓝图\\05_背景关联文件夹\\产品化文档_15_逻辑永续协议栈_V1.md",
+                              "TokenEst_Low":  5050,
+                              "Chars":  20199,
+                              "Lines":  648
+                          },
+                          {
+                              "Filename":  "21_角色规格书_守护者_V5.2.md",
+                              "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\01_宪章_法律与哲学\\02_roles\\21_角色规格书_守护者_V5.2.md",
+                              "TokenEst_Low":  4617,
+                              "Chars":  18468,
+                              "Lines":  408
+                          },
+                          {
+                              "Filename":  "Token预算动态裁剪算法 V2.0.md",
+                              "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\03_技术实现_规格书\\system_services\\Token预算动态裁剪算法 V2.0.md",
+                              "TokenEst_Low":  4549,
+                              "Chars":  18193,
+                              "Lines":  649
+                          },
+                          {
+                              "Filename":  "思想之翼”知识库YAML化工程任务书.md",
+                              "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\03_技术实现_规格书\\system_services\\思想之翼”知识库YAML化工程任务书.md",
+                              "TokenEst_Low":  4332,
+                              "Chars":  17326,
+                              "Lines":  370
+                          },
+                          {
+                              "Filename":  "苍穹系统API契约：战略视界 V1.4.md",
+                              "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\02_技术蓝图_契约\\api_covenants\\苍穹系统API契约：战略视界 V1.4.md",
+                              "TokenEst_Low":  3415,
+                              "Chars":  13659,
+                              "Lines":  404
+                          },
+                          {
+                              "Filename":  "系统服务_苍穹调度器技术规格书  V1.3.md",
+                              "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\03_技术实现_规格书\\system_services\\系统服务_苍穹调度器技术规格书  V1.3.md",
+                              "TokenEst_Low":  3242,
+                              "Chars":  12968,
+                              "Lines":  309
+                          },
+                          {
+                              "Filename":  "21_角色规格书_解构师_V4.1.md",
+                              "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\01_宪章_法律与哲学\\02_roles\\21_角色规格书_解构师_V4.1.md",
+                              "TokenEst_Low":  2606,
+                              "Chars":  10422,
+                              "Lines":  218
+                          },
+                          {
+                              "Filename":  "苍穹系统API契约：战术视界 V1.0.md",
+                              "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\02_技术蓝图_契约\\api_covenants\\苍穹系统API契约：战术视界 V1.0.md",
+                              "TokenEst_Low":  2576,
+                              "Chars":  10304,
+                              "Lines":  281
+                          },
+                          {
+                              "Filename":  "苍穹系统API契约：战役视界 V1.4.md",
+                              "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\02_技术蓝图_契约\\api_covenants\\苍穹系统API契约：战役视界 V1.4.md",
+                              "TokenEst_Low":  2274,
+                              "Chars":  9093,
+                              "Lines":  244
+                          },
+                          {
+                              "Filename":  "系统服务_苍穹控制塔UI_UX设计白皮书 V1.1.md",
+                              "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\03_技术实现_规格书\\system_services\\系统服务_苍穹控制塔UI_UX设计白皮书 V1.1.md",
+                              "TokenEst_Low":  2259,
+                              "Chars":  9036,
+                              "Lines":  104
+                          }
+                      ],
+    "ProbeFile":  "Batch1_window_probe_2025-08-20.txt",
+    "ExecutedAt":  "2025-08-20 15:03:34"
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="r1_alpha_suite" tests="3" failures="2" errors="0" time="12.34">
+  <properties>
+    <property name="version" value="R1-Alpha-0.1.0"/>
+  </properties>
+  <testcase classname="chat.flow" name="should_reply_in_2s" time="3.21">
+    <failure message="响应超时(>2s)">Timeout after 2.8s</failure>
+  </testcase>
+  <testcase classname="pm.dashboard" name="should_show_core_status" time="1.00"/>
+  <testcase classname="project.board" name="should_create_task" time="8.13">
+    <failure message="保存失败">HTTP 500</failure>
+  </testcase>
+</testsuite>

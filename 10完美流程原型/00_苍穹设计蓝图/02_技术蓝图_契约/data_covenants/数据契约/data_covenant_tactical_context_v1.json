@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "covenant://data/tactical_context/v1",
+  "title": "数据契约：守护者聚合产物 - 战术上下文",
+  "description": "定义了由守护者(Guardian)为战术视界角色（创作工作坊）聚合的'战术上下文'数据结构。它为将一个具体的'战役章纲'转化为最终文字，提供了最小完备信息集。",
+  "version": "1.0.0",
+  "type": "object",
+  "properties": {
+    "approved_campaign_arc": {
+      "description": "来自上游、已批准的'战役章纲'的核心内容",
+      "type": "object",
+      "properties": {
+        "arc_id": { "type": "string", "description": "来源章纲的唯一ID" },
+        "narrative_stage": { "type": "string", "enum": ["S1", "S2", "S3", "S4"] },
+        "target_chapter_index": { "type": "integer" },
+        "key_events": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "本章必须包含的关键事件ID列表"
+        },
+        "km_value_targets": {
+          "type": "object",
+          "properties": {
+            "k_value_target": { "type": "number" },
+            "m_value_target": { "type": "number" }
+          },
+          "required": ["k_value_target", "m_value_target"]
+        }
+      },
+      "required": ["arc_id", "target_chapter_index", "key_events"]
+    },
+    "source_content": {
+      "description": "待改编的原文内容",
+      "type": "object",
+      "properties": {
+        "source_chapter_text": { "type": "string", "description": "当前待改编章节的L0原文" }
+      },
+      "required": ["source_chapter_text"]
+    },
+    "contextual_window": {
+      "description": "为确保叙事连贯性而提供的上下文窗口",
+      "type": "object",
+      "properties": {
+        "previous_chapters_summary": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "chapter_index": { "type": "integer" },
+              "summary": { "type": "string" }
+            }
+          }
+        },
+        "next_chapters_outline": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "chapter_index": { "type": "integer" },
+              "outline": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  },
+  "required": ["approved_campaign_arc", "source_content", "contextual_window"]
+}

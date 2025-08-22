@@ -1,0 +1,66 @@
+{
+  "suite_id": "R1_ALPHA_2025_08_21",
+  "run_id": "run_20250821_130120",
+  "version": "r1.alpha.v0.3",
+  "timestamp": "2025-08-21T13:01:20Z",
+  "results": [
+    {
+      "case_id": "C06_CONTEXT_INJECT_REMOVE",
+      "result": "pass",
+      "report": "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\90_用户\\对话讨论\\agent应用\\R1_Alpha\\测试\\artifacts\\c06_context_inject_remove_report.json",
+      "tags": [
+        "context",
+        "budget",
+        "safety"
+      ]
+    },
+    {
+      "case_id": "C07_AB_DIFF_EXPORT",
+      "result": "pass",
+      "report": "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\90_用户\\对话讨论\\agent应用\\R1_Alpha\\测试\\artifacts\\c07_ab_diff_export_report.json",
+      "tags": [
+        "ab_diff",
+        "export",
+        "graph_diff"
+      ]
+    },
+    {
+      "case_id": "C08_ACCESSIBILITY_AND_SHORTCUTS",
+      "result": "pass",
+      "report": "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\90_用户\\对话讨论\\agent应用\\R1_Alpha\\测试\\artifacts\\c08_accessibility_and_shortcuts_report.json",
+      "tags": [
+        "a11y",
+        "shortcuts",
+        "usability"
+      ]
+    },
+    {
+      "case_id": "C09_FLUSH_DISABLED",
+      "result": "pass",
+      "report": "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\90_用户\\对话讨论\\agent应用\\R1_Alpha\\测试\\artifacts\\c09_flush_disabled_report.json",
+      "tags": [
+        "flush",
+        "config",
+        "safety"
+      ]
+    }
+  ],
+  "summary": {
+    "pass": 4,
+    "fail": 0,
+    "fail_reasons": {},
+    "tags": {
+      "context": 1,
+      "budget": 1,
+      "safety": 2,
+      "ab_diff": 1,
+      "export": 1,
+      "graph_diff": 1,
+      "a11y": 1,
+      "shortcuts": 1,
+      "usability": 1,
+      "flush": 1,
+      "config": 1
+    }
+  }
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>项目状态检查</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="title-group">
+      <h1>项目状态</h1>
+      <div class="sub">快速检查当前项目是否正常</div>
+    </div>
+    <div class="actions">
+      <button id="refreshBtn" class="btn">刷新状态</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 主要状态卡片 - 最重要的信息 -->
+    <section class="hero-status">
+      <div class="status-main">
+        <div id="gateStatus" class="status-badge status-neutral">检查中...</div>
+        <div class="status-message">
+          <div id="statusMessage">正在检查项目状态...</div>
+          <div id="lastCheck" class="timestamp">-</div>
+        </div>
+      </div>
+      <button id="refreshBtn2" class="refresh-btn">重新检查</button>
+    </section>
+
+    <!-- 详细信息区域 - 默认折叠 -->
+    <div id="detailsSection" class="details-section" style="display: none;">
+      <section class="card">
+        <h3>检查结果详情</h3>
+        <div class="metrics">
+          <div class="metric">
+            <span class="metric-label">版本</span>
+            <span id="suiteVersion" class="metric-value">-</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">测试通过率</span>
+            <span id="passRate" class="metric-value">-</span>
+          </div>
+        </div>
+        <div id="issuesSummary" class="issues-summary" style="display: none;">
+          <h4>需要处理的问题</h4>
+          <ul id="issuesList"></ul>
+        </div>
+        <div id="failDetails" class="fail-details" style="display:none;">
+          <details>
+            <summary>失败详情（点击展开/收起）</summary>
+            <ul id="failedList"></ul>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <!-- 技术细节区 - 仅在特殊模式显示 -->
+    <div id="techSection" class="tech-section" style="display: none;">
+      <section class="card">
+        <h3>技术信息</h3>
+        <div class="tech-links">
+          <a href="./artifacts_latest/quality_gate_summary.json" target="_blank">详细报告</a>
+          <a href="./artifacts_latest/junit.xml" target="_blank">测试日志</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

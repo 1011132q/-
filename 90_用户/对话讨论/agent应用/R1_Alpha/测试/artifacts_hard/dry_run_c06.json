@@ -1,0 +1,6 @@
+{
+  "selection": {"selected_note_ids": [10, 20, 30]},
+  "budget": {"show_tokens": 5200, "billable_tokens": 70000},
+  "timestamp": "2025-08-21T00:00:00Z",
+  "version": "r1.alpha.v0.3"
+}

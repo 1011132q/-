@@ -1,0 +1,33 @@
+{
+    "目标阈值": 90000,
+    "实际载荷": 87240,
+    "窗口余量": 2760,
+    "安全使用率": "97%",
+    "探针状态": "WARNING",
+    "测试时间": "2025-01-20 16:45:30",
+    "观察点记录": {
+        "0.95_threshold": {
+            "token_count": 85500,
+            "status": "REACHED",
+            "response_quality": "STABLE",
+            "latency_ms": 1240
+        },
+        "0.98_threshold": {
+            "token_count": 88200,
+            "status": "REACHED", 
+            "response_quality": "SLIGHT_DEGRADATION",
+            "latency_ms": 1580
+        },
+        "0.99_threshold": {
+            "token_count": 89100,
+            "status": "REACHED",
+            "response_quality": "NOTICEABLE_COMPRESSION",
+            "latency_ms": 1920
+        }
+    },
+    "CU校准误差": "2.8%",
+    "载荷组成": {
+        "sync_manifest_lite": 84607,
+        "batch3_additional": 2633
+    }
+}

@@ -1,0 +1,8 @@
+{
+  "shortcuts": {
+    "toggle_ab_view": "Ctrl+Shift+D",
+    "export_ab_diff": "Ctrl+E",
+    "copy_ab_diff": "Ctrl+C",
+    "inject_context": "Ctrl+I"
+  }
+}

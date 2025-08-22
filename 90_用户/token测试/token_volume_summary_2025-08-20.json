@@ -1,0 +1,68 @@
+﻿{
+    "Root":  "d:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型",
+    "GeneratedAt":  "2025-08-20T14:24:13",
+    "FileCount":  34,
+    "TotalChars":  338380,
+    "TotalLines":  8511,
+    "TotalBytes":  436223,
+    "TotalTokenEst_Low":  84607,
+    "TotalTokenEst_Mid":  112804,
+    "TotalTokenEst_High":  338380,
+    "Top5ByChars":  [
+                        {
+                            "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\sync_manifest.json",
+                            "RelPath":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\sync_manifest.json",
+                            "Ext":  ".json",
+                            "Chars":  108089,
+                            "Lines":  2871,
+                            "Bytes":  120193,
+                            "TokenEst_Low":  27023,
+                            "TokenEst_Mid":  36030,
+                            "TokenEst_High":  108089
+                        },
+                        {
+                            "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\02_参考架构与历史蓝图\\05_背景关联文件夹\\产品化文档_15_逻辑永续协议栈_V1.md",
+                            "RelPath":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\02_参考架构与历史蓝图\\05_背景关联文件夹\\产品化文档_15_逻辑永续协议栈_V1.md",
+                            "Ext":  ".md",
+                            "Chars":  20199,
+                            "Lines":  648,
+                            "Bytes":  26367,
+                            "TokenEst_Low":  5050,
+                            "TokenEst_Mid":  6733,
+                            "TokenEst_High":  20199
+                        },
+                        {
+                            "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\01_宪章_法律与哲学\\02_roles\\21_角色规格书_守护者_V5.2.md",
+                            "RelPath":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\01_宪章_法律与哲学\\02_roles\\21_角色规格书_守护者_V5.2.md",
+                            "Ext":  ".md",
+                            "Chars":  18468,
+                            "Lines":  408,
+                            "Bytes":  23942,
+                            "TokenEst_Low":  4617,
+                            "TokenEst_Mid":  6156,
+                            "TokenEst_High":  18468
+                        },
+                        {
+                            "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\03_技术实现_规格书\\system_services\\Token预算动态裁剪算法 V2.0.md",
+                            "RelPath":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\03_技术实现_规格书\\system_services\\Token预算动态裁剪算法 V2.0.md",
+                            "Ext":  ".md",
+                            "Chars":  18193,
+                            "Lines":  649,
+                            "Bytes":  21542,
+                            "TokenEst_Low":  4549,
+                            "TokenEst_Mid":  6065,
+                            "TokenEst_High":  18193
+                        },
+                        {
+                            "Path":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\03_技术实现_规格书\\system_services\\思想之翼”知识库YAML化工程任务书.md",
+                            "RelPath":  "D:\\00-G.工作\\0-AI工作区\\0817_10人完美流程\\10完美流程原型\\00_苍穹设计蓝图\\03_技术实现_规格书\\system_services\\思想之翼”知识库YAML化工程任务书.md",
+                            "Ext":  ".md",
+                            "Chars":  17326,
+                            "Lines":  370,
+                            "Bytes":  25491,
+                            "TokenEst_Low":  4332,
+                            "TokenEst_Mid":  5776,
+                            "TokenEst_High":  17326
+                        }
+                    ]
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>R1 Alpha Wireframe - DAG Readonly</title>
+  <rect x="0" y="0" width="1200" height="800" fill="#0f1115"/>
+  <rect x="0" y="0" width="1200" height="56" fill="#151922"/>
+  <text x="20" y="35" fill="#e6e9ef" font-size="18" font-family="Inter" font-weight="700">工作流 DAG · 只读视图</text>
+  <!-- Legend -->
+  <rect x="940" y="80" width="240" height="120" rx="10" fill="#12161d" stroke="#2a3242"/>
+  <text x="960" y="105" fill="#9fb0c6" font-size="13">图例</text>
+  <rect x="960" y="120" width="16" height="10" fill="#2dd4bf"/><text x="980" y="128" fill="#e6e9ef" font-size="12">进行中</text>
+  <rect x="960" y="140" width="16" height="10" fill="#94a3b8"/><text x="980" y="148" fill="#e6e9ef" font-size="12">待执行</text>
+  <rect x="960" y="160" width="16" height="10" fill="#ef4444"/><text x="980" y="168" fill="#e6e9ef" font-size="12">失败</text>
+  <!-- Nodes -->
+  <rect x="120" y="140" width="160" height="60" rx="10" fill="#161b24" stroke="#2f3b52"/>
+  <text x="140" y="175" fill="#e6e9ef" font-size="12">接收输入</text>
+  <rect x="380" y="140" width="160" height="60" rx="10" fill="#2dd4bf" stroke="#2f3b52"/>
+  <text x="400" y="175" fill="#0f1115" font-size="12">检索证据</text>
+  <rect x="640" y="140" width="160" height="60" rx="10" fill="#94a3b8" stroke="#2f3b52"/>
+  <text x="660" y="175" fill="#0f1115" font-size="12">生成草案</text>
+  <rect x="900" y="140" width="160" height="60" rx="10" fill="#94a3b8" stroke="#2f3b52"/>
+  <text x="920" y="175" fill="#0f1115" font-size="12">评审/修订</text>
+  <!-- Edges -->
+  <line x1="280" y1="170" x2="380" y2="170" stroke="#2a3242" stroke-width="2"/>
+  <line x1="540" y1="170" x2="640" y2="170" stroke="#2a3242" stroke-width="2"/>
+  <line x1="800" y1="170" x2="900" y2="170" stroke="#2a3242" stroke-width="2"/>
+  <!-- Bottom detail drawer -->
+  <rect x="80" y="540" width="1040" height="200" rx="12" fill="#12161d" stroke="#2a3242"/>
+  <text x="100" y="570" fill="#9fb0c6" font-size="13">节点详情（只读）</text>
+  <text x="100" y="595" fill="#e6e9ef" font-size="12">输入、输出摘要、耗时、错误与日志链接</text>
+  <text x="20" y="780" fill="#9fb0c6" font-size="12">说明：R1 不提供编辑，仅可高亮当前执行状态与查看节点详情</text>
+  <g id="SpecNotes-DAGReadonly" visibility="hidden" data-type="spec-notes">
+    <desc><![CDATA[
+{
+  "component": "DAGReadonly",
+  "hint": {"key":"dag.readonly.hint","text":"当前为只读模式：可查看状态与日志，不支持编辑。"},
+  "status_in_progress": {"key":"dag.status.in_progress","text":"执行中…"},
+  "status_failed": {"key":"dag.status.failed","text":"执行失败，查看详情。"},
+  "status_pending": {"key":"dag.status.pending","text":"等待执行。"}
+}
+    ]]></desc>
+  </g>
+</svg>

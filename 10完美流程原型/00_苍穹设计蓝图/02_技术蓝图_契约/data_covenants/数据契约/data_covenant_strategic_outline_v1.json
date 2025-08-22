@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "covenant://data/strategic_outline/v1",
+  "title": "数据契约：守护者聚合产物 - L0层战略大纲",
+  "description": "定义了由守护者(Guardian)的知识聚合平台生成的、关于原著的'L0层战略大纲'的数据结构。这是一个高信息密度、低Token占用的聚合视图。",
+  "version": "1.0.0",
+  "type": "object",
+  "properties": {
+    "core_plotlines": {
+      "description": "故事的核心情节线索摘要",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "plotline_id": { "type": "string", "description": "情节线唯一ID" },
+          "summary": { "type": "string", "description": "情节线概要" },
+          "related_chapters": { 
+            "type": "array", 
+            "items": { "type": "integer" },
+            "description": "关联章节列表"
+          }
+        },
+        "required": ["plotline_id", "summary"]
+      }
+    },
+    "character_arcs": {
+      "description": "关键角色的成长或堕落弧光",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "character_id": { "type": "string", "description": "角色唯一ID" },
+          "arc_summary": { "type": "string", "description": "角色弧光概要" },
+          "key_turning_points": {
+            "description": "关键转折点列表",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "chapter": { "type": "integer", "description": "转折点所在章节" },
+                "event_summary": { "type": "string", "description": "转折事件概要" }
+              },
+              "required": ["chapter", "event_summary"]
+            }
+          }
+        },
+        "required": ["character_id", "arc_summary"]
+      }
+    },
+    "major_events": {
+      "description": "故事中的重大事件及其影响",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "event_id": { "type": "string", "description": "事件唯一ID" },
+          "description": { "type": "string", "description": "事件描述" },
+          "chapter": { "type": "integer", "description": "事件发生章节" },
+          "impact_summary": { "type": "string", "description": "事件影响概要" }
+        },
+        "required": ["event_id", "description", "chapter"]
+      }
+    }
+  },
+  "required": ["core_plotlines", "character_arcs", "major_events"]
+}
